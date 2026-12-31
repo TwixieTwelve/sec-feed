@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:17:39.556336Z",
+ "generated_at": "2026-12-31T23:41:16.304117Z",
  "items": [
   {
    "id": "bd9725b53650",
@@ -433,7 +433,7 @@
    "category": "vulnerabilities",
    "published": "2026-12-23T00:00:00Z",
    "first_seen": "2026-12-24T01:32:02.748168Z",
-   "importance": 76,
+   "importance": 75,
    "is_hot": false,
    "tags": [
     "KEV",
@@ -1459,7 +1459,7 @@
    "category": "vulnerabilities",
    "published": "2026-12-22T00:00:00Z",
    "first_seen": "2026-12-23T01:27:21.252611Z",
-   "importance": 56,
+   "importance": 55,
    "is_hot": false,
    "tags": [
     "KEV",
@@ -1911,87 +1911,6 @@
    "summary_ru": "Perforce Puppet Enterprise содержит уязвимость десериализации недоверенных данных в коде обработки отчетов Puppet, которая позволяет клиенту с любым сертификатом агента, подписанным центром сертификации, выполнять произвольный код на сервере Puppet от имени пользователя службы, отправляя отчет, содержащий специально созданный объект rich-data…"
   },
   {
-   "id": "d352c92249b5",
-   "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-   "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-   "source": "CISA KEV",
-   "sources": [
-    "CISA KEV"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-23T00:00:00Z",
-   "first_seen": "2026-12-24T01:32:02.748168Z",
-   "importance": 51,
-   "is_hot": false,
-   "tags": [
-    "KEV"
-   ],
-   "cve": {
-    "id": "CVE-2026-156442",
-    "kev": true,
-    "product": "Quantum CatDV",
-    "epss": 0.0217,
-    "epss_percentile": 0.8345
-   },
-   "title_ru": "CVE-2026-156442: уязвимость Quantum CatDV Server, связанная с некорректной нейтрализацией специальных элементов, используемых в команде SQL",
-   "summary_ru": "Quantum CatDV Server содержит уязвимость, связанную с некорректной нейтрализацией специальных элементов, используемых в команде SQL. Она позволяет аутентифицированному пользователю с высокими привилегиями влиять на конфиденциальность и целостность приложения по сети."
-  },
-  {
-   "id": "221bdd310aac",
-   "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-   "source": "CISA KEV",
-   "sources": [
-    "CISA KEV"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-23T00:00:00Z",
-   "first_seen": "2026-12-24T01:32:02.748168Z",
-   "importance": 51,
-   "is_hot": false,
-   "tags": [
-    "KEV"
-   ],
-   "cve": {
-    "id": "CVE-2026-156441",
-    "kev": true,
-    "product": "Quantum CatDV",
-    "epss": 0.0303,
-    "epss_percentile": 0.8832
-   },
-   "title_ru": "CVE-2026-156441: уязвимость, связанная с отсутствием аутентификации для критически важной функции в Quantum CatDV Server",
-   "summary_ru": "Quantum CatDV Server содержит уязвимость, связанную с отсутствием аутентификации для критически важных функций. Она позволяет удаленному неаутентифицированному злоумышленнику создать учетную запись пользователя, в том числе учетную запись администратора, и использовать ее для получения аутентифицированного доступа к приложению."
-  },
-  {
-   "id": "bcc6e15d0d71",
-   "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-   "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-   "source": "CISA KEV",
-   "sources": [
-    "CISA KEV"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-23T00:00:00Z",
-   "first_seen": "2026-12-24T01:32:02.748168Z",
-   "importance": 51,
-   "is_hot": false,
-   "tags": [
-    "KEV"
-   ],
-   "cve": {
-    "id": "CVE-2026-144980",
-    "kev": true,
-    "product": "Six Apart Movable Type",
-    "epss": 0.013,
-    "epss_percentile": 0.7218
-   },
-   "title_ru": "CVE-2026-144980: уязвимость, связанная с наблюдаемым несоответствием в Six Apart Movable Type",
-   "summary_ru": "В Data API системы Six Apart Movable Type присутствует уязвимость, связанная с несоответствием данных. Она позволяет удаленному неаутентифицированному злоумышленнику получать конфиденциальную информацию через конечные точки списков."
-  },
-  {
    "id": "c2a32384367b",
    "title": "CVE-2025-46337: ADOdb SQL Injection Vulnerability",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
@@ -2100,60 +2019,85 @@
    "summary_ru": "N-able MailAssure (SpamExperts) содержит уязвимость подделки запросов на стороне сервера в проверке соединения для синхронизации LDAP, которая позволяет аутентифицированному пользователю API подключаться к произвольным внутренним хостам и портам, определять, какие из них доступны, и отправлять специально созданные данные внутренним службам."
   },
   {
-   "id": "5929cd6292d8",
-   "title": "CVE-2026-161903: XWiki Platform is a generic wiki platform. The XWiki dashboard template injects the title of an XWiki document in a…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161903",
-   "summary": "XWiki Platform is a generic wiki platform. The XWiki dashboard template injects the title of an XWiki document in a translation that is then evaluated with the rights of a privileged user (the author of the template), leading to remote code execution. This vulnerability can be exploited by a guest…",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-29T14:19:58.140000Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 50,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.3",
-    "remote code execution",
-    "exploited"
-   ],
-   "cve": {
-    "id": "CVE-2026-161903",
-    "kev": false,
-    "cvss": 9.3,
-    "epss": 0.0138,
-    "epss_percentile": 0.7381
-   },
-   "title_ru": "CVE-2026-161903: XWiki Platform — это универсальная вики-платформа. Шаблон панели управления XWiki вставляет заголовок документа XWiki в…",
-   "summary_ru": "XWiki Platform — это универсальная вики-платформа. Шаблон панели управления XWiki вставляет заголовок документа XWiki в перевод, который затем обрабатывается с правами привилегированного пользователя (автора шаблона), что приводит к удаленному выполнению кода. Эта уязвимость может быть использована гостем…"
-  },
-  {
-   "id": "3818a7f5a066",
-   "title": "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-   "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "id": "d352c92249b5",
+   "title": "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
    "source": "CISA KEV",
    "sources": [
     "CISA KEV"
    ],
    "category": "vulnerabilities",
-   "published": "2026-12-22T00:00:00Z",
-   "first_seen": "2026-12-23T01:27:21.252611Z",
+   "published": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-24T01:32:02.748168Z",
    "importance": 50,
    "is_hot": false,
    "tags": [
     "KEV"
    ],
    "cve": {
-    "id": "CVE-2026-138442",
+    "id": "CVE-2026-156442",
     "kev": true,
-    "product": "ServiceNow ServiceNow AI Platform",
-    "epss": 0.0333,
-    "epss_percentile": 0.8935
+    "product": "Quantum CatDV",
+    "epss": 0.0217,
+    "epss_percentile": 0.8345
    },
-   "title_ru": "CVE-2026-138442: уязвимость, связанная с небезопасным отражением, в платформе ИИ ServiceNow",
-   "summary_ru": "Платформа ServiceNow AI использует уязвимость, связанную с использованием управляемых извне входных данных для выбора классов или кода («небезопасная рефлексия»), которая позволяет неаутентифицированному удаленному злоумышленнику обойти ограничения «песочницы» скриптов и выполнить произвольный код на уязвимом экземпляре."
+   "title_ru": "CVE-2026-156442: уязвимость Quantum CatDV Server, связанная с некорректной нейтрализацией специальных элементов, используемых в команде SQL",
+   "summary_ru": "Quantum CatDV Server содержит уязвимость, связанную с некорректной нейтрализацией специальных элементов, используемых в команде SQL. Она позволяет аутентифицированному пользователю с высокими привилегиями влиять на конфиденциальность и целостность приложения по сети."
+  },
+  {
+   "id": "221bdd310aac",
+   "title": "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "source": "CISA KEV",
+   "sources": [
+    "CISA KEV"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-24T01:32:02.748168Z",
+   "importance": 50,
+   "is_hot": false,
+   "tags": [
+    "KEV"
+   ],
+   "cve": {
+    "id": "CVE-2026-156441",
+    "kev": true,
+    "product": "Quantum CatDV",
+    "epss": 0.0303,
+    "epss_percentile": 0.8832
+   },
+   "title_ru": "CVE-2026-156441: уязвимость, связанная с отсутствием аутентификации для критически важной функции в Quantum CatDV Server",
+   "summary_ru": "Quantum CatDV Server содержит уязвимость, связанную с отсутствием аутентификации для критически важных функций. Она позволяет удаленному неаутентифицированному злоумышленнику создать учетную запись пользователя, в том числе учетную запись администратора, и использовать ее для получения аутентифицированного доступа к приложению."
+  },
+  {
+   "id": "bcc6e15d0d71",
+   "title": "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+   "source": "CISA KEV",
+   "sources": [
+    "CISA KEV"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-23T00:00:00Z",
+   "first_seen": "2026-12-24T01:32:02.748168Z",
+   "importance": 50,
+   "is_hot": false,
+   "tags": [
+    "KEV"
+   ],
+   "cve": {
+    "id": "CVE-2026-144980",
+    "kev": true,
+    "product": "Six Apart Movable Type",
+    "epss": 0.013,
+    "epss_percentile": 0.7218
+   },
+   "title_ru": "CVE-2026-144980: уязвимость, связанная с наблюдаемым несоответствием в Six Apart Movable Type",
+   "summary_ru": "В Data API системы Six Apart Movable Type присутствует уязвимость, связанная с несоответствием данных. Она позволяет удаленному неаутентифицированному злоумышленнику получать конфиденциальную информацию через конечные точки списков."
   },
   {
    "id": "483014236cf7",
@@ -2332,6 +2276,62 @@
    "summary_ru": "BaaRai ARTEX 0.7.2 содержит уязвимость удаленного выполнения кода, поскольку функция sandboxCheckBrowserInput проверяет только аргументы URL-адреса и игнорирует аргумент имени файла инструментов MCP для общего браузера. Вредоносная отсканированная страница может направить агента в browser_network_request, где злоумышленник запишет байты в…"
   },
   {
+   "id": "5929cd6292d8",
+   "title": "CVE-2026-161903: XWiki Platform is a generic wiki platform. The XWiki dashboard template injects the title of an XWiki document in a…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161903",
+   "summary": "XWiki Platform is a generic wiki platform. The XWiki dashboard template injects the title of an XWiki document in a translation that is then evaluated with the rights of a privileged user (the author of the template), leading to remote code execution. This vulnerability can be exploited by a guest…",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-29T14:19:58.140000Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
+   "importance": 49,
+   "is_hot": false,
+   "tags": [
+    "CVSS 9.3",
+    "remote code execution",
+    "exploited"
+   ],
+   "cve": {
+    "id": "CVE-2026-161903",
+    "kev": false,
+    "cvss": 9.3,
+    "epss": 0.0138,
+    "epss_percentile": 0.7381
+   },
+   "title_ru": "CVE-2026-161903: XWiki Platform — это универсальная вики-платформа. Шаблон панели управления XWiki вставляет заголовок документа XWiki в…",
+   "summary_ru": "XWiki Platform — это универсальная вики-платформа. Шаблон панели управления XWiki вставляет заголовок документа XWiki в перевод, который затем обрабатывается с правами привилегированного пользователя (автора шаблона), что приводит к удаленному выполнению кода. Эта уязвимость может быть использована гостем…"
+  },
+  {
+   "id": "3818a7f5a066",
+   "title": "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "source": "CISA KEV",
+   "sources": [
+    "CISA KEV"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-22T00:00:00Z",
+   "first_seen": "2026-12-23T01:27:21.252611Z",
+   "importance": 49,
+   "is_hot": false,
+   "tags": [
+    "KEV"
+   ],
+   "cve": {
+    "id": "CVE-2026-138442",
+    "kev": true,
+    "product": "ServiceNow ServiceNow AI Platform",
+    "epss": 0.0333,
+    "epss_percentile": 0.8935
+   },
+   "title_ru": "CVE-2026-138442: уязвимость, связанная с небезопасным отражением, в платформе ИИ ServiceNow",
+   "summary_ru": "Платформа ServiceNow AI использует уязвимость, связанную с использованием управляемых извне входных данных для выбора классов или кода («небезопасная рефлексия»), которая позволяет неаутентифицированному удаленному злоумышленнику обойти ограничения «песочницы» скриптов и выполнить произвольный код на уязвимом экземпляре."
+  },
+  {
    "id": "be8f0834cb0e",
    "title": "Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations",
    "url": "https://hackers-arise.com/command-and-control-c2-nukerat-c2-for-advanced-red-team-operations/",
@@ -2465,6 +2465,32 @@
    ],
    "title_ru": "Предоставление доступа один раз, отзыв доступа везде: авторизация AI-агента в разных приложениях с помощью ончейн-учетных данных",
    "summary_ru": "Человек, делегирующий работу автономному агенту, должен иметь возможность предоставлять, проверять, ограничивать по времени и в одностороннем порядке отзывать его полномочия в отношении всех инструментов, с которыми он может взаимодействовать: серверов протокола контекста модели (MCP), веб-API, смарт-контрактов. Если авторизация осуществляется для каждого приложения отдельно, то каждое…"
+  },
+  {
+   "id": "f8c476fe7f11",
+   "title": "CVE-2026-163700: LabyMod 4 4.0.0 before 4.4.12 on Windows contains a remote code execution vulnerability that allows malicious Minecraft…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163700",
+   "summary": "LabyMod 4 4.0.0 before 4.4.12 on Windows contains a remote code execution vulnerability that allows malicious Minecraft servers to run code by sending unvalidated OPEN_BROWSER URLs via the Neo protocol InteractionMenuPacket. Attackers can add an interaction menu entry with a file URI pointing to a…",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-31T23:18:16.583000Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
+   "importance": 47,
+   "is_hot": false,
+   "tags": [
+    "CVSS 8.6",
+    "remote code execution"
+   ],
+   "cve": {
+    "id": "CVE-2026-163700",
+    "kev": false,
+    "cvss": 8.6
+   },
+   "title_ru": "CVE-2026-163700: LabyMod 4 4.0.0 (версии до 4.4.12) для Windows содержит уязвимость, связанную с удаленным выполнением кода, которая позволяет злоумышленникам в Minecraft…",
+   "summary_ru": "LabyMod 4 4.0.0 (версии до 4.4.12) для Windows содержит уязвимость удаленного выполнения кода, которая позволяет вредоносным серверам Minecraft выполнять код, отправляя непроверенные URL-адреса OPEN_BROWSER через пакет InteractionMenuPacket протокола Neo. Злоумышленники могут добавить элемент меню взаимодействия с URI файла, указывающим на…"
   },
   {
    "id": "572f50929f88",
@@ -3523,74 +3549,6 @@
    "summary_ru": "SAP NetWeaver Enterprise Portal содержит уязвимость, связанную с неправильной нейтрализацией специальных элементов в логике запроса данных. Она позволяет не прошедшему аутентификацию злоумышленнику раскрывать или изменять информацию о сервере с помощью внедренных свойств среды JNDI или URL-адреса, используемого при операциях поиска JNDI."
   },
   {
-   "id": "1ac00fd23408",
-   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console…",
-   "source": "The Hacker News",
-   "sources": [
-    "The Hacker News"
-   ],
-   "category": "news",
-   "published": "2026-12-31T08:48:35Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
-   "importance": 44,
-   "is_hot": false,
-   "tags": [
-    "exploited",
-    "actively exploited"
-   ],
-   "title_ru": "CISA выявило 8 активно эксплуатируемых уязвимостей в Trellix HX, VMware vCenter и PaperCut",
-   "summary_ru": "В среду Агентство США по кибербезопасности и безопасности инфраструктуры (CISA) добавило восемь уязвимостей, затрагивающих Trellix HX Console, Broadcom VMware vCenter, а также PaperCut NG и MF, в свой каталог известных эксплуатируемых уязвимостей (KEV), сославшись на доказательства их активной эксплуатации. Консоль Trellix HX…"
-  },
-  {
-   "id": "aec586592731",
-   "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
-   "url": "https://arxiv.org/abs/2612.46434v1",
-   "summary": "Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive through multiple MCP capabilities and server interfaces, while…",
-   "source": "arXiv cs.CR (LLM security)",
-   "sources": [
-    "arXiv cs.CR (LLM security)"
-   ],
-   "category": "llm_security",
-   "published": "2026-12-29T11:37:21Z",
-   "first_seen": "2026-12-30T06:43:15.605682Z",
-   "importance": 44,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "cs.SE",
-    "mcp",
-    "model context protocol"
-   ],
-   "title_ru": "MCP-TRIDENT: поиск уязвимостей сервера MCP с помощью синтеза запросов, адаптированных к репозиторию",
-   "summary_ru": "Протокол контекста модели (MCP) соединяет ИИ-агентов с внешними системами, но уязвимости в обычно надежном серверном коде могут подвергнуть конфиденциальные операции воздействию ненадежных входных данных. Обнаружить такие уязвимости непросто, поскольку данные поступают через множество функций MCP и серверных интерфейсов, в то время как…"
-  },
-  {
-   "id": "f380d9308971",
-   "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-   "url": "https://arxiv.org/abs/2612.46389v1",
-   "summary": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive.…",
-   "source": "arXiv cs.CR (LLM security)",
-   "sources": [
-    "arXiv cs.CR (LLM security)"
-   ],
-   "category": "llm_security",
-   "published": "2026-12-29T11:05:28Z",
-   "first_seen": "2026-12-30T06:43:15.605682Z",
-   "importance": 44,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "cs.AI",
-    "cs.CL",
-    "prompt injection",
-    "llm"
-   ],
-   "title_ru": "Удаление с целью обмана: использование очистителей подсказок в качестве оружия в агентах на основе больших языковых моделей",
-   "summary_ru": "Механизмы защиты по принципу «обнаружить и удалить» оберегают агентов языковых моделей от косвенной инъекции подсказок, удаляя подозрительные фрагменты из результатов работы ненадежных инструментов. Эти фрагменты также могут содержать факты, необходимые для выполнения задачи. Мы показываем, как это совпадение превращает очистку в примитив удаления, контролируемый злоумышленником…"
-  },
-  {
    "id": "03eac80b0569",
    "title": "Microsoft Releases Update to Address CVE-2026-105519",
    "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
@@ -3614,27 +3572,72 @@
    "summary_ru": "Cisco Talos отслеживает внеполосную (OOB) публикацию информации об уязвимости CVE-2026-105519, затрагивающей Microsoft IIS. Эта критическая уязвимость, связанная с удаленным выполнением кода (RCE), уже использовалась злоумышленниками, и организациям следует незамедлительно установить соответствующие патчи. Она также была добавлена в"
   },
   {
-   "id": "466deab7022b",
-   "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
-   "url": "https://arxiv.org/abs/2612.48416v1",
-   "summary": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense…",
+   "id": "1ac00fd23408",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console…",
+   "source": "The Hacker News",
+   "sources": [
+    "The Hacker News"
+   ],
+   "category": "news",
+   "published": "2026-12-31T08:48:35Z",
+   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "importance": 43,
+   "is_hot": false,
+   "tags": [
+    "exploited",
+    "actively exploited"
+   ],
+   "title_ru": "CISA выявило 8 активно эксплуатируемых уязвимостей в Trellix HX, VMware vCenter и PaperCut",
+   "summary_ru": "В среду Агентство США по кибербезопасности и безопасности инфраструктуры (CISA) добавило восемь уязвимостей, затрагивающих Trellix HX Console, Broadcom VMware vCenter, а также PaperCut NG и MF, в свой каталог известных эксплуатируемых уязвимостей (KEV), сославшись на доказательства их активной эксплуатации. Консоль Trellix HX…"
+  },
+  {
+   "id": "aec586592731",
+   "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+   "url": "https://arxiv.org/abs/2612.46434v1",
+   "summary": "Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive through multiple MCP capabilities and server interfaces, while…",
    "source": "arXiv cs.CR (LLM security)",
    "sources": [
     "arXiv cs.CR (LLM security)"
    ],
    "category": "llm_security",
-   "published": "2026-12-30T13:13:58Z",
-   "first_seen": "2026-12-31T06:40:06.462249Z",
+   "published": "2026-12-29T11:37:21Z",
+   "first_seen": "2026-12-30T06:43:15.605682Z",
    "importance": 43,
    "is_hot": false,
    "tags": [
-    "cs.AI",
     "cs.CR",
-    "exploit",
-    "jailbreak"
+    "cs.SE",
+    "mcp",
+    "model context protocol"
    ],
-   "title_ru": "Геометрия контрастивной стратегии, кондиционирование с помощью мягких промптов и маршрутизация по принципу «закрытия при отказе» для защиты от джейлбрейка в многоязычных системах",
-   "summary_ru": "Убедительные джейлбрейки на индийских языках используют пробелы в межъязыковом согласовании с помощью схем социальной инженерии. Для LingualSafety 1.0 (ICON 2026) в рамках ограничения базовой модели Qwen/Qwen3-8B для английского, хинди, бенгали, маратхи и пенджаби мы представляем SafetyFusion — трехкомпонентную систему защиты…"
+   "title_ru": "MCP-TRIDENT: поиск уязвимостей сервера MCP с помощью синтеза запросов, адаптированных к репозиторию",
+   "summary_ru": "Протокол контекста модели (MCP) соединяет ИИ-агентов с внешними системами, но уязвимости в обычно надежном серверном коде могут подвергнуть конфиденциальные операции воздействию ненадежных входных данных. Обнаружить такие уязвимости непросто, поскольку данные поступают через множество функций MCP и серверных интерфейсов, в то время как…"
+  },
+  {
+   "id": "f380d9308971",
+   "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.46389v1",
+   "summary": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive.…",
+   "source": "arXiv cs.CR (LLM security)",
+   "sources": [
+    "arXiv cs.CR (LLM security)"
+   ],
+   "category": "llm_security",
+   "published": "2026-12-29T11:05:28Z",
+   "first_seen": "2026-12-30T06:43:15.605682Z",
+   "importance": 43,
+   "is_hot": false,
+   "tags": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "prompt injection",
+    "llm"
+   ],
+   "title_ru": "Удаление с целью обмана: использование очистителей подсказок в качестве оружия в агентах на основе больших языковых моделей",
+   "summary_ru": "Механизмы защиты по принципу «обнаружить и удалить» оберегают агентов языковых моделей от косвенной инъекции подсказок, удаляя подозрительные фрагменты из результатов работы ненадежных инструментов. Эти фрагменты также могут содержать факты, необходимые для выполнения задачи. Мы показываем, как это совпадение превращает очистку в примитив удаления, контролируемый злоумышленником…"
   },
   {
    "id": "1108d4cb65c7",
@@ -3712,34 +3715,6 @@
    "summary_ru": "Уязвимость удаленного выполнения кода через внедрение кода в схему инструмента MCP в LM Studio. Эта уязвимость позволяет удаленным злоумышленникам выполнять произвольный код на уязвимых установках LM Studio. Для эксплуатации этой уязвимости аутентификация не требуется. Конкретная уязвимость связана с обработкой…"
   },
   {
-   "id": "fd444d4a1a85",
-   "title": "CVE-2026-162635: A weakness has been identified in Libre Space Foundation upsat-ecss-services up to…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162635",
-   "summary": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the component ADCS Power Control Telecommand Handler. This manipulation causes…",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-31T06:18:18.030000Z",
-   "first_seen": "2026-12-31T06:40:06.462249Z",
-   "importance": 42,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.3",
-    "adcs"
-   ],
-   "cve": {
-    "id": "CVE-2026-162635",
-    "kev": false,
-    "cvss": 9.3,
-    "epss": 0.0092,
-    "epss_percentile": 0.6238
-   },
-   "title_ru": "CVE-2026-162635: Обнаружена уязвимость в Libre Space Foundation upsat-ecss-services до…",
-   "summary_ru": "Была обнаружена уязвимость в Libre Space Foundation upsat-ecss-services до версии 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Уязвимость затрагивает функцию power_control_api файла platform/adcs/power_ctrl.c компонента ADCS Power Control Telecommand Handler. Эта манипуляция приводит к…"
-  },
-  {
    "id": "9fb96b191aa2",
    "title": "CVE-2026-162178: A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the…",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162178",
@@ -3766,6 +3741,29 @@
    },
    "title_ru": "CVE-2026-162178: в TOTOLINK A3700R 9.1.2u.6322_20220609 обнаружена уязвимость. Эта проблема затрагивает функцию getVpnAccountCfg…",
    "summary_ru": "В TOTOLINK A3700R 9.1.2u.6322_20220609 обнаружена уязвимость. Эта проблема затрагивает функцию getVpnAccountCfg файла /www/cgi-bin/cstecgi.cgi компонента VPN Lease Parser. Эта манипуляция приводит к переполнению буфера, расположенного в стеке. Атаку можно осуществить удаленно. Эксплойт был…"
+  },
+  {
+   "id": "466deab7022b",
+   "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+   "url": "https://arxiv.org/abs/2612.48416v1",
+   "summary": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense…",
+   "source": "arXiv cs.CR (LLM security)",
+   "sources": [
+    "arXiv cs.CR (LLM security)"
+   ],
+   "category": "llm_security",
+   "published": "2026-12-30T13:13:58Z",
+   "first_seen": "2026-12-31T06:40:06.462249Z",
+   "importance": 42,
+   "is_hot": false,
+   "tags": [
+    "cs.AI",
+    "cs.CR",
+    "exploit",
+    "jailbreak"
+   ],
+   "title_ru": "Геометрия контрастивной стратегии, кондиционирование с помощью мягких промптов и маршрутизация по принципу «закрытия при отказе» для защиты от джейлбрейка в многоязычных системах",
+   "summary_ru": "Убедительные джейлбрейки на индийских языках используют пробелы в межъязыковом согласовании с помощью схем социальной инженерии. Для LingualSafety 1.0 (ICON 2026) в рамках ограничения базовой модели Qwen/Qwen3-8B для английского, хинди, бенгали, маратхи и пенджаби мы представляем SafetyFusion — трехкомпонентную систему защиты…"
   },
   {
    "id": "0def7276f830",
@@ -3865,33 +3863,32 @@
    "summary_ru": "В Honeywell Experion PKS присутствует уязвимость, связанная с некорректной проверкой путей. Злоумышленник может воспользоваться этой уязвимостью, изменив доступные для записи файлы конфигурации, что приведет к удаленному выполнению кода (RCE). Honeywell рекомендует обновить Honeywell Experion PKS до последней версии."
   },
   {
-   "id": "b97ce907c5c6",
-   "title": "CVE-2026-160584: ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160584",
-   "summary": "ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell…",
+   "id": "fd444d4a1a85",
+   "title": "CVE-2026-162635: A weakness has been identified in Libre Space Foundation upsat-ecss-services up to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162635",
+   "summary": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the component ADCS Power Control Telecommand Handler. This manipulation causes…",
    "source": "NVD",
    "sources": [
     "NVD"
    ],
    "category": "vulnerabilities",
-   "published": "2026-12-27T14:19:52.240000Z",
-   "first_seen": "2026-12-27T19:51:02.911912Z",
+   "published": "2026-12-31T06:18:18.030000Z",
+   "first_seen": "2026-12-31T06:40:06.462249Z",
    "importance": 41,
    "is_hot": false,
    "tags": [
-    "CVSS 7.7",
-    "prompt injection",
-    "mcp"
+    "CVSS 9.3",
+    "adcs"
    ],
    "cve": {
-    "id": "CVE-2026-160584",
+    "id": "CVE-2026-162635",
     "kev": false,
-    "cvss": 7.7,
-    "epss": 0.0183,
-    "epss_percentile": 0.8025
+    "cvss": 9.3,
+    "epss": 0.0092,
+    "epss_percentile": 0.6238
    },
-   "title_ru": "CVE-2026-160584: ECC (ecc-universal) 1.10.0 до версии 2.2.2 содержит уязвимость внедрения команд ОС в…",
-   "summary_ru": "ECC (ecc-universal) 1.10.0 (версии до 2.2.2) содержит уязвимость внедрения команд ОС в файле scripts/hooks/mcp-health-check.js, которая позволяет злоумышленникам выполнять команды командной оболочки через непроверенные имена серверов MCP. Злоумышленники, использующие инъекцию в командную строку, могут инициировать неудачный вызов MCP, имя сервера которого содержит команду оболочки…"
+   "title_ru": "CVE-2026-162635: Обнаружена уязвимость в Libre Space Foundation upsat-ecss-services до…",
+   "summary_ru": "Была обнаружена уязвимость в Libre Space Foundation upsat-ecss-services до версии 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Уязвимость затрагивает функцию power_control_api файла platform/adcs/power_ctrl.c компонента ADCS Power Control Telecommand Handler. Эта манипуляция приводит к…"
   },
   {
    "id": "25d2abf002ae",
@@ -4193,6 +4190,32 @@
    "summary_ru": "Prompt Injection — это основная нерешенная проблема безопасности для агентов на основе больших языковых моделей (LLM), и сообщество теперь согласно с тем, что устойчивость следует оценивать в отношении адаптивных злоумышленников, а не фиксированных тестовых инъекций. Существует множество адаптивных участников «красных команд», и большинство из них созданы для максимизации коэффициента успешности атак (ASR). Однако ASR…"
   },
   {
+   "id": "5f4b41388dd8",
+   "title": "CVE-2026-163630: imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163630",
+   "summary": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, modify, or delete…",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-31T19:18:38.280000Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
+   "importance": 40,
+   "is_hot": false,
+   "tags": [
+    "CVSS 9.3",
+    "authentication bypass"
+   ],
+   "cve": {
+    "id": "CVE-2026-163630",
+    "kev": false,
+    "cvss": 9.3
+   },
+   "title_ru": "CVE-2026-163630: imagemagick-webui (версии до 1.1.10) содержит уязвимость, связанную с обходом аутентификации, которая позволяет неаутентифицированным злоумышленникам…",
+   "summary_ru": "imagemagick-webui (версии до 1.1.10) содержит уязвимость, связанную с обходом аутентификации, которая позволяет неаутентифицированным злоумышленникам подделывать токены для входа в систему, используя значение jwt_secret по умолчанию, опубликованное в открытом доступе. Злоумышленники могут подписывать токены HS256 для любого идентификатора пользователя, чтобы выдавать себя за этого пользователя и читать, изменять или удалять…"
+  },
+  {
    "id": "351ad7e79559",
    "title": "CVE-2026-163495: ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in…",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163495",
@@ -4219,25 +4242,33 @@
    "summary_ru": "ComfyUI-Login версий до 1.0.1 содержит уязвимость обхода аутентификации в промежуточном ПО check_login_status в файле password.py, которое пропускает проверки входа для путей, заканчивающихся на .js, .css, .css.map или .ico. Неаутентифицированные злоумышленники могут вызывать маршруты /userdata/{file} с такими именами файлов, чтобы читать…"
   },
   {
-   "id": "eae6832c990f",
-   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-   "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier…",
-   "source": "The Hacker News",
+   "id": "b97ce907c5c6",
+   "title": "CVE-2026-160584: ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160584",
+   "summary": "ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell…",
+   "source": "NVD",
    "sources": [
-    "The Hacker News"
+    "NVD"
    ],
-   "category": "news",
-   "published": "2026-12-29T12:31:15Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
+   "category": "vulnerabilities",
+   "published": "2026-12-27T14:19:52.240000Z",
+   "first_seen": "2026-12-27T19:51:02.911912Z",
    "importance": 40,
    "is_hot": false,
    "tags": [
-    "remote code execution",
-    "exploited"
+    "CVSS 7.7",
+    "prompt injection",
+    "mcp"
    ],
-   "title_ru": "Laravel Livewire устраняет критическую уязвимость, которая могла позволить неавторизованным злоумышленникам выполнять PHP-код",
-   "summary_ru": "Livewire, полнофункциональный фреймворк для Laravel, выпустил патчи для критической уязвимости, которая, в случае успешной эксплуатации, может привести к удаленному выполнению кода. Уязвимость, у которой нет идентификатора CVE, отслеживается с помощью идентификатора GitHub Security Advisories (GHSA)…"
+   "cve": {
+    "id": "CVE-2026-160584",
+    "kev": false,
+    "cvss": 7.7,
+    "epss": 0.0183,
+    "epss_percentile": 0.8025
+   },
+   "title_ru": "CVE-2026-160584: ECC (ecc-universal) 1.10.0 до версии 2.2.2 содержит уязвимость внедрения команд ОС в…",
+   "summary_ru": "ECC (ecc-universal) 1.10.0 (версии до 2.2.2) содержит уязвимость внедрения команд ОС в файле scripts/hooks/mcp-health-check.js, которая позволяет злоумышленникам выполнять команды командной оболочки через непроверенные имена серверов MCP. Злоумышленники, использующие инъекцию в командную строку, могут инициировать неудачный вызов MCP, имя сервера которого содержит команду оболочки…"
   },
   {
    "id": "c62e903faa4a",
@@ -4507,116 +4538,25 @@
    "summary_ru": "UniFi выпустила обновления безопасности для устранения 10 уязвимостей в UniFi OS, включая критические баги, которые могут быть использованы для раскрытия конфиденциальной информации и обхода аутентификации. Ниже представлен список уязвимостей критического и высокого уровня серьезности. - CVE-2026-162355 (оценка по шкале CVSS: 9,6) - Внешнее управление…"
   },
   {
-   "id": "c20927c1c491",
-   "title": "CVE-2026-159755: Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159755",
-   "summary": "Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2.",
-   "source": "NVD",
+   "id": "eae6832c990f",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier…",
+   "source": "The Hacker News",
    "sources": [
-    "NVD"
+    "The Hacker News"
    ],
-   "category": "vulnerabilities",
-   "published": "2026-12-30T13:18:12.100000Z",
-   "first_seen": "2026-12-30T17:05:48.116755Z",
+   "category": "news",
+   "published": "2026-12-29T12:31:15Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
    "importance": 39,
    "is_hot": false,
    "tags": [
-    "CVSS 9.8",
-    "privilege escalation"
+    "remote code execution",
+    "exploited"
    ],
-   "cve": {
-    "id": "CVE-2026-159755",
-    "kev": false,
-    "cvss": 9.8,
-    "epss": 0.0061,
-    "epss_percentile": 0.5085
-   },
-   "title_ru": "CVE-2026-159755: уязвимость, связанная с неправильным назначением привилегий в системе бронирования Dimitri Grassi Salon (salon-booking-system), позволяет…",
-   "summary_ru": "Уязвимость, связанная с неправильным назначением привилегий в системе бронирования Dimitri Grassi Salon booking system, позволяет повысить привилегии. Эта проблема затрагивает систему бронирования Salon booking system: с версии n/a по версию 10.33.2."
-  },
-  {
-   "id": "63c92eedac47",
-   "title": "CVE-2026-162435: Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162435",
-   "summary": "Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments. Attackers can request paths like /public/..;/admin/ that match a Bypass Auth rule while…",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-30T12:19:28.593000Z",
-   "first_seen": "2026-12-30T17:05:48.116755Z",
-   "importance": 39,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.2",
-    "authentication bypass"
-   ],
-   "cve": {
-    "id": "CVE-2026-162435",
-    "kev": false,
-    "cvss": 9.2,
-    "epss": 0.0125,
-    "epss_percentile": 0.712
-   },
-   "title_ru": "CVE-2026-162435: Pangolin (версии до 1.29.0) содержит уязвимость обхода аутентификации в правиле сопоставления путей isPathAllowed(), которая…",
-   "summary_ru": "Pangolin версий до 1.29.0 содержит уязвимость обхода аутентификации в сопоставлении правил пути isPathAllowed(), которая позволяет неаутентифицированным злоумышленникам обходить аутентификацию ресурсов с помощью сегментов пути ..;. Злоумышленники могут запрашивать пути вроде /public/..;/admin/, которые соответствуют правилу обхода аутентификации, в то время как…"
-  },
-  {
-   "id": "1d142b1437ec",
-   "title": "CVE-2026-162432: Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162432",
-   "summary": "Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because checkPath() matches anonymous paths against the raw request path instead of the normalized path. Unauthenticated remote attackers can send requests starting with an anonymous prefix…",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-30T12:19:27.550000Z",
-   "first_seen": "2026-12-30T17:05:48.116755Z",
-   "importance": 39,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.3",
-    "authentication bypass"
-   ],
-   "cve": {
-    "id": "CVE-2026-162432",
-    "kev": false,
-    "cvss": 9.3,
-    "epss": 0.0125,
-    "epss_percentile": 0.7124
-   },
-   "title_ru": "CVE-2026-162432: Nessie до версии 0.110.2 содержит уязвимость обхода аутентификации в функции NessieAuthMechanism.authenticate(), поскольку…",
-   "summary_ru": "Nessie (версии до 0.110.2) содержит уязвимость обхода аутентификации в функции NessieAuthMechanism.authenticate(), поскольку checkPath() сопоставляет анонимные пути с исходным путем запроса, а не с нормализованным путем. Неаутентифицированные удаленные злоумышленники могут отправлять запросы, начинающиеся с анонимного префикса…"
-  },
-  {
-   "id": "65e90fbe1284",
-   "title": "CVE-2026-158972: Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158972",
-   "summary": "Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue affects WordLift: from n/a through 3.54.20.",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-30T10:18:06.847000Z",
-   "first_seen": "2026-12-30T17:05:48.116755Z",
-   "importance": 39,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.8",
-    "privilege escalation"
-   ],
-   "cve": {
-    "id": "CVE-2026-158972",
-    "kev": false,
-    "cvss": 9.8,
-    "epss": 0.0065,
-    "epss_percentile": 0.526
-   },
-   "title_ru": "CVE-2026-158972: уязвимость, связанная с неправильным назначением привилегий в WordLift Srl WordLift wordlift, позволяет повысить привилегии. Эта проблема…",
-   "summary_ru": "Уязвимость, связанная с неправильным назначением привилегий в WordLift Srl WordLift wordlift, позволяет повысить привилегии. Эта проблема затрагивает WordLift: от н/д до версии 3.54.20."
+   "title_ru": "Laravel Livewire устраняет критическую уязвимость, которая могла позволить неавторизованным злоумышленникам выполнять PHP-код",
+   "summary_ru": "Livewire, полнофункциональный фреймворк для Laravel, выпустил патчи для критической уязвимости, которая, в случае успешной эксплуатации, может привести к удаленному выполнению кода. Уязвимость, у которой нет идентификатора CVE, отслеживается с помощью идентификатора GitHub Security Advisories (GHSA)…"
   },
   {
    "id": "8efbc7f8848b",
@@ -4663,27 +4603,6 @@
    "summary_ru": "Хакеры используют критическую уязвимость в непатченных платформах HaloPSA с собственным хостингом, которыми пользуются поставщики ИТ-услуг, после того как код эксплойта стал общедоступным. [...]"
   },
   {
-   "id": "7eaa7eb58abd",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…",
-   "source": "The Hacker News",
-   "sources": [
-    "The Hacker News"
-   ],
-   "category": "news",
-   "published": "2026-12-28T17:00:39Z",
-   "first_seen": "2026-12-28T22:36:46.387262Z",
-   "importance": 39,
-   "is_hot": false,
-   "tags": [
-    "0-day",
-    "exploit"
-   ],
-   "title_ru": "⚡ Краткий обзор: уязвимость нулевого дня в iPhone, Halo2Shell, ИИ-модели без цензуры, взлом W3C, взлом Coinbase и многое другое",
-   "summary_ru": "На этой неделе закройте первую половину нескольких новостей и попробуйте угадать, как злоумышленники проникли в систему. Кто-то рылся в электронной почте совета директоров в поисках банковских реквизитов. Вы бы догадались, что причина — ошибка в инструменте, который проверяет код на веб-страницах? Или что взлом, в результате которого злоумышленники получили доступ к базам данных клиентов, начался…"
-  },
-  {
    "id": "f33046f5e95f",
    "title": "CVE-2026-160204: Muse Group MuseHub for Windows before 3.4.0 (2335) contains a local privilege escalation vulnerability in…",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160204",
@@ -4710,34 +4629,6 @@
    },
    "title_ru": "CVE-2026-160204: Muse Group MuseHub для Windows (версии до 3.4.0 (2335)) содержит уязвимость, связанную с повышением локальных привилегий в…",
    "summary_ru": "Muse Group MuseHub для Windows версий до 3.4.0 (2335) содержит уязвимость локального повышения привилегий в MuseHubUpdaterService через неаутентифицированный именованный канал. Злоумышленники с низкими привилегиями могут отправлять запросы UpdateMuseHub, указывая подписанный исполняемый файл Muse Group рядом с вредоносной DLL-библиотекой, что позволяет выполнить подмену DLL-библиотеки…"
-  },
-  {
-   "id": "cd8d2fd4d991",
-   "title": "CVE-2026-113805: Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113805",
-   "summary": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML…",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-22T22:19:44.340000Z",
-   "first_seen": "2026-12-23T01:27:21.252611Z",
-   "importance": 39,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.3",
-    "deserialization"
-   ],
-   "cve": {
-    "id": "CVE-2026-113805",
-    "kev": false,
-    "cvss": 9.3,
-    "epss": 0.0129,
-    "epss_percentile": 0.7196
-   },
-   "title_ru": "CVE-2026-113805: десериализация ненадежных данных в обработчике LabelArchive (AXInterface.LabelArchive.StringToObject) в Nextworld…",
-   "summary_ru": "Десериализация недоверенных данных в обработчике LabelArchive (AXInterface.LabelArchive.StringToObject) в Nextworld ScanWorkX 7.13.0.1 для Windows позволяет неаутентифицированному удаленному злоумышленнику выполнять произвольный код в контексте учетной записи службы ScanWorkX с помощью специально созданного XML-файла с префиксом длины…"
   },
   {
    "id": "1a3ceccad5f1",
@@ -5087,6 +4978,118 @@
    "summary_ru": "Oracle готовится выпустить патчи безопасности для 11 уязвимостей в Java SE во вторник, 17 ноября 2026 года. Всеми этими уязвимостями можно воспользоваться удаленно без аутентификации. При этом в отдельных отчетах содержится предупреждение о потенциально критической уязвимости удаленного выполнения кода (RCE), затрагивающей OpenJDK. 11…"
   },
   {
+   "id": "c20927c1c491",
+   "title": "CVE-2026-159755: Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159755",
+   "summary": "Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2.",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-30T13:18:12.100000Z",
+   "first_seen": "2026-12-30T17:05:48.116755Z",
+   "importance": 38,
+   "is_hot": false,
+   "tags": [
+    "CVSS 9.8",
+    "privilege escalation"
+   ],
+   "cve": {
+    "id": "CVE-2026-159755",
+    "kev": false,
+    "cvss": 9.8,
+    "epss": 0.0061,
+    "epss_percentile": 0.5085
+   },
+   "title_ru": "CVE-2026-159755: уязвимость, связанная с неправильным назначением привилегий в системе бронирования Dimitri Grassi Salon (salon-booking-system), позволяет…",
+   "summary_ru": "Уязвимость, связанная с неправильным назначением привилегий в системе бронирования Dimitri Grassi Salon booking system, позволяет повысить привилегии. Эта проблема затрагивает систему бронирования Salon booking system: с версии n/a по версию 10.33.2."
+  },
+  {
+   "id": "63c92eedac47",
+   "title": "CVE-2026-162435: Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162435",
+   "summary": "Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments. Attackers can request paths like /public/..;/admin/ that match a Bypass Auth rule while…",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-30T12:19:28.593000Z",
+   "first_seen": "2026-12-30T17:05:48.116755Z",
+   "importance": 38,
+   "is_hot": false,
+   "tags": [
+    "CVSS 9.2",
+    "authentication bypass"
+   ],
+   "cve": {
+    "id": "CVE-2026-162435",
+    "kev": false,
+    "cvss": 9.2,
+    "epss": 0.0125,
+    "epss_percentile": 0.712
+   },
+   "title_ru": "CVE-2026-162435: Pangolin (версии до 1.29.0) содержит уязвимость обхода аутентификации в правиле сопоставления путей isPathAllowed(), которая…",
+   "summary_ru": "Pangolin версий до 1.29.0 содержит уязвимость обхода аутентификации в сопоставлении правил пути isPathAllowed(), которая позволяет неаутентифицированным злоумышленникам обходить аутентификацию ресурсов с помощью сегментов пути ..;. Злоумышленники могут запрашивать пути вроде /public/..;/admin/, которые соответствуют правилу обхода аутентификации, в то время как…"
+  },
+  {
+   "id": "1d142b1437ec",
+   "title": "CVE-2026-162432: Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162432",
+   "summary": "Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because checkPath() matches anonymous paths against the raw request path instead of the normalized path. Unauthenticated remote attackers can send requests starting with an anonymous prefix…",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-30T12:19:27.550000Z",
+   "first_seen": "2026-12-30T17:05:48.116755Z",
+   "importance": 38,
+   "is_hot": false,
+   "tags": [
+    "CVSS 9.3",
+    "authentication bypass"
+   ],
+   "cve": {
+    "id": "CVE-2026-162432",
+    "kev": false,
+    "cvss": 9.3,
+    "epss": 0.0125,
+    "epss_percentile": 0.7124
+   },
+   "title_ru": "CVE-2026-162432: Nessie до версии 0.110.2 содержит уязвимость обхода аутентификации в функции NessieAuthMechanism.authenticate(), поскольку…",
+   "summary_ru": "Nessie (версии до 0.110.2) содержит уязвимость обхода аутентификации в функции NessieAuthMechanism.authenticate(), поскольку checkPath() сопоставляет анонимные пути с исходным путем запроса, а не с нормализованным путем. Неаутентифицированные удаленные злоумышленники могут отправлять запросы, начинающиеся с анонимного префикса…"
+  },
+  {
+   "id": "65e90fbe1284",
+   "title": "CVE-2026-158972: Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158972",
+   "summary": "Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue affects WordLift: from n/a through 3.54.20.",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-30T10:18:06.847000Z",
+   "first_seen": "2026-12-30T17:05:48.116755Z",
+   "importance": 38,
+   "is_hot": false,
+   "tags": [
+    "CVSS 9.8",
+    "privilege escalation"
+   ],
+   "cve": {
+    "id": "CVE-2026-158972",
+    "kev": false,
+    "cvss": 9.8,
+    "epss": 0.0065,
+    "epss_percentile": 0.526
+   },
+   "title_ru": "CVE-2026-158972: уязвимость, связанная с неправильным назначением привилегий в WordLift Srl WordLift wordlift, позволяет повысить привилегии. Эта проблема…",
+   "summary_ru": "Уязвимость, связанная с неправильным назначением привилегий в WordLift Srl WordLift wordlift, позволяет повысить привилегии. Эта проблема затрагивает WordLift: от н/д до версии 3.54.20."
+  },
+  {
    "id": "bf98d771b244",
    "title": "CVE-2023-54432: PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated…",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
@@ -5227,87 +5230,25 @@
    "summary_ru": "HentaiPark 0.14.5 (версии до 0.17.3) содержит уязвимость обхода аутентификации на сервере API веб-сборки, поскольку хук onRequest в session.ts проверяет недекодированный URL-адрес запроса на наличие префикса /api/v1/. Неаутентифицированные злоумышленники могут выполнить процентное кодирование символов пути, чтобы получить доступ к любому маршруту /api/v1/*…"
   },
   {
-   "id": "bbaa8e7a97b9",
-   "title": "CVE-2026-161884: vutuv 7.76.0 before commit e85a67df contains an authentication bypass vulnerability that allows unauthenticated…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161884",
-   "summary": "vutuv 7.76.0 before commit e85a67df contains an authentication bypass vulnerability that allows unauthenticated attackers to brute-force authenticator codes because verify_totp() in lib/vutuv/login_codes.ex lacks per-account attempt limits. Attackers can spoof the X-Real-IP, X-Client-IP or…",
-   "source": "NVD",
+   "id": "7eaa7eb58abd",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…",
+   "source": "The Hacker News",
    "sources": [
-    "NVD"
+    "The Hacker News"
    ],
-   "category": "vulnerabilities",
-   "published": "2026-12-29T14:19:57.413000Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
+   "category": "news",
+   "published": "2026-12-28T17:00:39Z",
+   "first_seen": "2026-12-28T22:36:46.387262Z",
    "importance": 38,
    "is_hot": false,
    "tags": [
-    "CVSS 9.1",
-    "authentication bypass"
+    "0-day",
+    "exploit"
    ],
-   "cve": {
-    "id": "CVE-2026-161884",
-    "kev": false,
-    "cvss": 9.1,
-    "epss": 0.0089,
-    "epss_percentile": 0.6138
-   },
-   "title_ru": "CVE-2026-161884: vutuv 7.76.0 до коммита e85a67df содержит уязвимость, связанную с обходом аутентификации, которая позволяет неаутентифицированным…",
-   "summary_ru": "vutuv 7.76.0 до коммита e85a67df содержит уязвимость обхода аутентификации, которая позволяет неаутентифицированным злоумышленникам подбирать коды аутентификатора методом перебора, поскольку в функции verify_totp() в lib/vutuv/login_codes.ex отсутствуют ограничения на количество попыток для каждого аккаунта. Злоумышленники могут подменить X-Real-IP, X-Client-IP или…"
-  },
-  {
-   "id": "a040ee0bd2ba",
-   "title": "CVE-2026-113588: REDCap enables Authentication Bypass in the super-user privilege check. An undefined SUPER_USER constant is treated as…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113588",
-   "summary": "REDCap enables Authentication Bypass in the super-user privilege check. An undefined SUPER_USER constant is treated as if the user were a super user and application grants full super-user privileges. Because SUPER_USER is only defined during normal authentication and the authentication routine…",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-29T13:18:05.087000Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 38,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.2",
-    "authentication bypass"
-   ],
-   "cve": {
-    "id": "CVE-2026-113588",
-    "kev": false,
-    "cvss": 9.2,
-    "epss": 0.0086,
-    "epss_percentile": 0.6039
-   },
-   "title_ru": "CVE-2026-113588: REDCap позволяет обойти аутентификацию при проверке привилегий суперпользователя. Неопределенная константа SUPER_USER рассматривается как…",
-   "summary_ru": "REDCap позволяет обойти аутентификацию при проверке привилегий суперпользователя. Неопределенная константа SUPER_USER обрабатывается так, как если бы пользователь был суперпользователем, и приложение предоставляет ему все права суперпользователя. Поскольку константа SUPER_USER определяется только во время обычной аутентификации и процедуры аутентификации…"
-  },
-  {
-   "id": "e2b6333ae990",
-   "title": "CVE-2026-161556: Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161556",
-   "summary": "Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer windows, allowing authenticated workspace guests to read local files. Attackers can post a comment with an HTML code block whose script runs in…",
-   "source": "NVD",
-   "sources": [
-    "NVD"
-   ],
-   "category": "vulnerabilities",
-   "published": "2026-12-29T12:19:27.213000Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 38,
-   "is_hot": false,
-   "tags": [
-    "CVSS 9.4"
-   ],
-   "cve": {
-    "id": "CVE-2026-161556",
-    "kev": false,
-    "cvss": 9.4,
-    "epss": 0.0066,
-    "epss_percentile": 0.5326
-   },
-   "title_ru": "CVE-2026-161556: Multica Desktop (версии до 0.19.0 включительно) содержит уязвимость, связанную с проверкой источника в функции createRendererWebPreferences(), которая…",
-   "summary_ru": "Multica Desktop до версии 0.19.0 содержит уязвимость проверки источника в функции createRendererWebPreferences(), которая отключает webSecurity для окон рендеринга file://, позволяя аутентифицированным гостям рабочей области читать локальные файлы. Злоумышленники могут опубликовать комментарий с блоком HTML-кода, скрипт которого выполняется в…"
+   "title_ru": "⚡ Краткий обзор: уязвимость нулевого дня в iPhone, Halo2Shell, ИИ-модели без цензуры, взлом W3C, взлом Coinbase и многое другое",
+   "summary_ru": "На этой неделе закройте первую половину нескольких новостей и попробуйте угадать, как злоумышленники проникли в систему. Кто-то рылся в электронной почте совета директоров в поисках банковских реквизитов. Вы бы догадались, что причина — ошибка в инструменте, который проверяет код на веб-страницах? Или что взлом, в результате которого злоумышленники получили доступ к базам данных клиентов, начался…"
   },
   {
    "id": "bcc8e0b9213b",
@@ -5387,29 +5328,6 @@
    "summary_ru": "Radar 1.4.4 (версии до 1.21.5) содержит уязвимость, связанную с удаленным выполнением кода, которая позволяет пользователям, имеющим доступ к редактированию секретов, выполнять команды через ненадежные плагины kubeconfig exec в функции handleCAPIClusterConnect(). Злоумышленники могут внедрить вредоносный секрет Cluster API (-kubeconfig), плагин exec которого выполняется на…"
   },
   {
-   "id": "d7293dbd7b10",
-   "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
-   "url": "https://arxiv.org/abs/2612.43636v1",
-   "summary": "When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect prompt injection, is among the top…",
-   "source": "arXiv cs.CR (LLM security)",
-   "sources": [
-    "arXiv cs.CR (LLM security)"
-   ],
-   "category": "llm_security",
-   "published": "2026-12-27T14:27:40Z",
-   "first_seen": "2026-12-29T07:18:32.592311Z",
-   "importance": 38,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "cs.AI",
-    "cs.LG",
-    "prompt injection"
-   ],
-   "title_ru": "CalIF: семантическое управление для защиты от инъекций промптов с вероятностными гарантиями",
-   "summary_ru": "Следуя инструкциям пользователя, большие языковые модели (LLM) часто обрабатывают данные из ненадежных источников. Такие данные могут содержать введенные злоумышленником инструкции, которые заставляют LLM выполнять только его указания. Эта угроза, известная как косвенная инъекция подсказок, является одной из самых серьезных…"
-  },
-  {
    "id": "cb7dde4c8df3",
    "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
    "url": "https://arxiv.org/abs/2612.41462v1",
@@ -5455,6 +5373,34 @@
    ],
    "title_ru": "Сравнение эффектов, а не выполнения: метаморфическое тестирование с типизированными эффектами для защиты LLM-агентов от инъекций в промпты",
    "summary_ru": "Агенты на основе больших языковых моделей (LLM) действуют с помощью инструментов, что делает их мишенями для косвенной инъекции подсказок: злоумышленник прячет инструкцию в контенте, который читает агент, и агент выполняет ее. При оценке устойчивости возникает проблема оракула тестирования: не существует автоматического критерия, определяющего, что агент должен делать с внедренным ответом инструмента…"
+  },
+  {
+   "id": "cd8d2fd4d991",
+   "title": "CVE-2026-113805: Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113805",
+   "summary": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML…",
+   "source": "NVD",
+   "sources": [
+    "NVD"
+   ],
+   "category": "vulnerabilities",
+   "published": "2026-12-22T22:19:44.340000Z",
+   "first_seen": "2026-12-23T01:27:21.252611Z",
+   "importance": 38,
+   "is_hot": false,
+   "tags": [
+    "CVSS 9.3",
+    "deserialization"
+   ],
+   "cve": {
+    "id": "CVE-2026-113805",
+    "kev": false,
+    "cvss": 9.3,
+    "epss": 0.0129,
+    "epss_percentile": 0.7196
+   },
+   "title_ru": "CVE-2026-113805: десериализация ненадежных данных в обработчике LabelArchive (AXInterface.LabelArchive.StringToObject) в Nextworld…",
+   "summary_ru": "Десериализация недоверенных данных в обработчике LabelArchive (AXInterface.LabelArchive.StringToObject) в Nextworld ScanWorkX 7.13.0.1 для Windows позволяет неаутентифицированному удаленному злоумышленнику выполнять произвольный код в контексте учетной записи службы ScanWorkX с помощью специально созданного XML-файла с префиксом длины…"
   },
   {
    "id": "7ba5dbe89c64",
@@ -5537,101 +5483,55 @@
    "summary_ru": "★6 · — · 298 ИИ-агентов, MCP-серверов и инструментов для этичного хакинга: пентестинг, веб, приложения, сети, OSINT, обратный инжиниринг и защита"
   },
   {
-   "id": "072777add7b1",
-   "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat",
-   "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-41-automating-cyber-defence-with-tracecat/",
-   "summary": "Tracecat is an open-source SOAR platform for automating security operations with AI agents. We built a phishing triage agent that analyzes suspicious emails and generates incident reports. The post Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat first…",
-   "source": "Hackers-Arise",
+   "id": "bbaa8e7a97b9",
+   "title": "CVE-2026-161884: vutuv 7.76.0 before commit e85a67df contains an authentication bypass vulnerability that allows unauthenticated…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161884",
+   "summary": "vutuv 7.76.0 before commit e85a67df contains an authentication bypass vulnerability that allows unauthenticated attackers to brute-force authenticator codes because verify_totp() in lib/vutuv/login_codes.ex lacks per-account attempt limits. Attackers can spoof the X-Real-IP, X-Client-IP or…",
+   "source": "NVD",
    "sources": [
-    "Hackers-Arise"
+    "NVD"
    ],
-   "category": "red_team_ref",
-   "published": "2026-12-28T15:11:51Z",
-   "first_seen": "2026-12-28T22:36:46.387262Z",
+   "category": "vulnerabilities",
+   "published": "2026-12-29T14:19:57.413000Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
    "importance": 37,
    "is_hot": false,
    "tags": [
-    "Artificial Intelligence",
-    "Cybersecurity Tools",
-    "Agentic AI",
-    "AI Agents",
-    "AI in Cybersecurity",
-    "artificial intelligence",
-    "blue team",
-    "cyber defense",
-    "phishing",
-    "agentic"
+    "CVSS 9.1",
+    "authentication bypass"
    ],
-   "title_ru": "Искусственный интеллект (ИИ) в кибербезопасности. Часть 41. Автоматизация киберзащиты с помощью Tracecat",
-   "summary_ru": "Tracecat — это платформа SOAR с открытым исходным кодом для автоматизации операций по обеспечению безопасности с помощью ИИ-агентов. Мы создали агент для сортировки фишинговых сообщений, который анализирует подозрительные электронные письма и формирует отчеты об инцидентах. Публикация «Искусственный интеллект (ИИ) в кибербезопасности, часть 41: Автоматизация киберзащиты с помощью Tracecat» впервые…"
+   "cve": {
+    "id": "CVE-2026-161884",
+    "kev": false,
+    "cvss": 9.1,
+    "epss": 0.0089,
+    "epss_percentile": 0.6138
+   },
+   "title_ru": "CVE-2026-161884: vutuv 7.76.0 до коммита e85a67df содержит уязвимость, связанную с обходом аутентификации, которая позволяет неаутентифицированным…",
+   "summary_ru": "vutuv 7.76.0 до коммита e85a67df содержит уязвимость обхода аутентификации, которая позволяет неаутентифицированным злоумышленникам подбирать коды аутентификатора методом перебора, поскольку в функции verify_totp() в lib/vutuv/login_codes.ex отсутствуют ограничения на количество попыток для каждого аккаунта. Злоумышленники могут подменить X-Real-IP, X-Client-IP или…"
   },
   {
-   "id": "0ffc34904b30",
-   "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
-   "url": "https://arxiv.org/abs/2612.44660v1",
-   "summary": "An automated red team can build a library of successful tests without ever producing one program that reproduces them together. We present Polyphony, a recursive self-improvement framework for agent red-teaming in real interactive environments, where safety failures alter system state and cause…",
-   "source": "arXiv cs.CR (agents)",
+   "id": "d7293dbd7b10",
+   "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
+   "url": "https://arxiv.org/abs/2612.43636v1",
+   "summary": "When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect prompt injection, is among the top…",
+   "source": "arXiv cs.CR (LLM security)",
    "sources": [
-    "arXiv cs.CR (agents)"
-   ],
-   "category": "ai_pentest",
-   "published": "2026-12-28T11:14:55Z",
-   "first_seen": "2026-12-29T07:18:32.592311Z",
-   "importance": 37,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "red team"
-   ],
-   "title_ru": "Polyphony: рекурсивное самосовершенствование для красного тиминга агентов",
-   "summary_ru": "Автоматизированная «красная команда» может создать библиотеку успешных тестов, даже не создавая единой программы, которая бы воспроизводила их все вместе. Представляем Polyphony — рекурсивную платформу самосовершенствования для красных команд агентов в реальных интерактивных средах, где сбои безопасности изменяют состояние системы и приводят к…"
-  },
-  {
-   "id": "911684de2fab",
-   "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
-   "url": "https://arxiv.org/abs/2612.43005v1",
-   "summary": "A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injected payload with a matched neutral control. On StepShield…",
-   "source": "arXiv cs.CR (agents)",
-   "sources": [
-    "arXiv cs.CR (agents)"
-   ],
-   "category": "ai_pentest",
-   "published": "2026-12-26T19:47:46Z",
-   "first_seen": "2026-12-29T07:18:32.592311Z",
-   "importance": 37,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "cs.CY",
-    "prompt injection"
-   ],
-   "title_ru": "Кто следит за защитными механизмами? Стресс-тестирование мониторов агента на уровне шагов на предмет инъекции в промпт",
-   "summary_ru": "Монитор, который считывает выходные данные инструмента агента, также считывает текст, написанный тем, кто контролирует эти выходные данные. Может ли этот текст задержать или подавить первое оповещение монитора? Мы воспроизводим записанные сеансы работы агента, редактируем только выходные данные инструмента и сравниваем каждую внедренную полезную нагрузку с соответствующим нейтральным контролем. На StepShield…"
-  },
-  {
-   "id": "91d7eed7f276",
-   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-   "url": "https://arxiv.org/abs/2612.37946v1",
-   "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration…",
-   "source": "arXiv cs.CR (agents)",
-   "sources": [
-    "arXiv cs.CR (agents)",
     "arXiv cs.CR (LLM security)"
    ],
-   "category": "ai_pentest",
-   "published": "2026-12-22T21:24:51Z",
-   "first_seen": "2026-12-24T10:34:26.825443Z",
+   "category": "llm_security",
+   "published": "2026-12-27T14:27:40Z",
+   "first_seen": "2026-12-29T07:18:32.592311Z",
    "importance": 37,
    "is_hot": false,
    "tags": [
     "cs.CR",
     "cs.AI",
-    "cs.MA",
-    "prompt injection",
-    "llm"
+    "cs.LG",
+    "prompt injection"
    ],
-   "title_ru": "За пределами одного агента: контроль потока информации для предотвращения заражения промптов в многоагентных системах на основе больших языковых моделей",
-   "summary_ru": "В многоагентных системах на основе LLM хорошо изученная проблема инъекции промптов усугубляется, поскольку одна инъектированная полезная нагрузка может распространяться через обычные сообщения между агентами. Это явление известно как заражение промптов. Используя доверие между агентами, заражение промптов может привести к утечке данных…"
+   "title_ru": "CalIF: семантическое управление для защиты от инъекций промптов с вероятностными гарантиями",
+   "summary_ru": "Следуя инструкциям пользователя, большие языковые модели (LLM) часто обрабатывают данные из ненадежных источников. Такие данные могут содержать введенные злоумышленником инструкции, которые заставляют LLM выполнять только его указания. Эта угроза, известная как косвенная инъекция подсказок, является одной из самых серьезных…"
   },
   {
    "id": "30a33faba6d6",
@@ -5818,26 +5718,54 @@
    "summary_ru": "Многоагентные ИИ-системы (MAS) быстро приобретают способность к комплексному обнаружению уязвимостей и синтезу эксплойтов в широких масштабах. Это привело к асимметрии в области эксплойтов бинарных файлов, что ставит защитников в крайне невыгодное положение. Чтобы противостоять автономной эксплуатации бинарных файлов с использованием МАС, мы предлагаем…"
   },
   {
-   "id": "7ee6f3721d2d",
-   "title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
-   "url": "https://arxiv.org/abs/2612.47206v1",
-   "summary": "Bit-Flip Attacks (BFAs) exploit hardware vulnerabilities such as RowHammer to change a small number of model weights in memory, and recent attacks to Large Language Models (LLMs) need only a few to a few tens of flips to degrade the model or to control its answers. Protecting the full model memory…",
+   "id": "072777add7b1",
+   "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat",
+   "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-41-automating-cyber-defence-with-tracecat/",
+   "summary": "Tracecat is an open-source SOAR platform for automating security operations with AI agents. We built a phishing triage agent that analyzes suspicious emails and generates incident reports. The post Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat first…",
+   "source": "Hackers-Arise",
+   "sources": [
+    "Hackers-Arise"
+   ],
+   "category": "red_team_ref",
+   "published": "2026-12-28T15:11:51Z",
+   "first_seen": "2026-12-28T22:36:46.387262Z",
+   "importance": 36,
+   "is_hot": false,
+   "tags": [
+    "Artificial Intelligence",
+    "Cybersecurity Tools",
+    "Agentic AI",
+    "AI Agents",
+    "AI in Cybersecurity",
+    "artificial intelligence",
+    "blue team",
+    "cyber defense",
+    "phishing",
+    "agentic"
+   ],
+   "title_ru": "Искусственный интеллект (ИИ) в кибербезопасности. Часть 41. Автоматизация киберзащиты с помощью Tracecat",
+   "summary_ru": "Tracecat — это платформа SOAR с открытым исходным кодом для автоматизации операций по обеспечению безопасности с помощью ИИ-агентов. Мы создали агент для сортировки фишинговых сообщений, который анализирует подозрительные электронные письма и формирует отчеты об инцидентах. Публикация «Искусственный интеллект (ИИ) в кибербезопасности, часть 41: Автоматизация киберзащиты с помощью Tracecat» впервые…"
+  },
+  {
+   "id": "0ffc34904b30",
+   "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+   "url": "https://arxiv.org/abs/2612.44660v1",
+   "summary": "An automated red team can build a library of successful tests without ever producing one program that reproduces them together. We present Polyphony, a recursive self-improvement framework for agent red-teaming in real interactive environments, where safety failures alter system state and cause…",
    "source": "arXiv cs.CR (agents)",
    "sources": [
     "arXiv cs.CR (agents)"
    ],
    "category": "ai_pentest",
-   "published": "2026-12-29T15:11:21Z",
-   "first_seen": "2026-12-31T06:40:06.462249Z",
+   "published": "2026-12-28T11:14:55Z",
+   "first_seen": "2026-12-29T07:18:32.592311Z",
    "importance": 36,
    "is_hot": false,
    "tags": [
     "cs.CR",
-    "cs.AI",
-    "exploit"
+    "red team"
    ],
-   "title_ru": "CAM-Shield: схема избирательной защиты весов для больших языковых моделей от скрытых атак с изменением битов с использованием ассоциативной памяти (CAM)",
-   "summary_ru": "Атаки типа «битовый сбой» (BFA) используют аппаратные уязвимости, такие как RowHammer, для изменения небольшого количества весов модели в памяти, а для недавних атак на большие языковые модели (LLM) требуется всего от нескольких до нескольких десятков сбоев, чтобы ухудшить качество модели или контролировать ее ответы. Защита всей памяти модели…"
+   "title_ru": "Polyphony: рекурсивное самосовершенствование для красного тиминга агентов",
+   "summary_ru": "Автоматизированная «красная команда» может создать библиотеку успешных тестов, даже не создавая единой программы, которая бы воспроизводила их все вместе. Представляем Polyphony — рекурсивную платформу самосовершенствования для красных команд агентов в реальных интерактивных средах, где сбои безопасности изменяют состояние системы и приводят к…"
   },
   {
    "id": "447669d69a2a",
@@ -5860,6 +5788,53 @@
    ],
    "title_ru": "Новые и обновленные шаблоны Red Team и тестов на проникновение.",
    "summary_ru": "Загрузите новый рабочий лист и шаблон отчета о тестировании на проникновение, обновленные шаблоны красной команды и примеры для вымышленной компании ABC Industries."
+  },
+  {
+   "id": "911684de2fab",
+   "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
+   "url": "https://arxiv.org/abs/2612.43005v1",
+   "summary": "A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injected payload with a matched neutral control. On StepShield…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-26T19:47:46Z",
+   "first_seen": "2026-12-29T07:18:32.592311Z",
+   "importance": 36,
+   "is_hot": false,
+   "tags": [
+    "cs.CR",
+    "cs.CY",
+    "prompt injection"
+   ],
+   "title_ru": "Кто следит за защитными механизмами? Стресс-тестирование мониторов агента на уровне шагов на предмет инъекции в промпт",
+   "summary_ru": "Монитор, который считывает выходные данные инструмента агента, также считывает текст, написанный тем, кто контролирует эти выходные данные. Может ли этот текст задержать или подавить первое оповещение монитора? Мы воспроизводим записанные сеансы работы агента, редактируем только выходные данные инструмента и сравниваем каждую внедренную полезную нагрузку с соответствующим нейтральным контролем. На StepShield…"
+  },
+  {
+   "id": "91d7eed7f276",
+   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+   "url": "https://arxiv.org/abs/2612.37946v1",
+   "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)",
+    "arXiv cs.CR (LLM security)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-22T21:24:51Z",
+   "first_seen": "2026-12-24T10:34:26.825443Z",
+   "importance": 36,
+   "is_hot": false,
+   "tags": [
+    "cs.CR",
+    "cs.AI",
+    "cs.MA",
+    "prompt injection",
+    "llm"
+   ],
+   "title_ru": "За пределами одного агента: контроль потока информации для предотвращения заражения промптов в многоагентных системах на основе больших языковых моделей",
+   "summary_ru": "В многоагентных системах на основе LLM хорошо изученная проблема инъекции промптов усугубляется, поскольку одна инъектированная полезная нагрузка может распространяться через обычные сообщения между агентами. Это явление известно как заражение промптов. Используя доверие между агентами, заражение промптов может привести к утечке данных…"
   },
   {
    "id": "d150eb2dc713",
@@ -6001,15 +5976,15 @@
    ],
    "category": "offensive_research",
    "published": "2026-10-15T13:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 36,
    "is_hot": false,
    "tags": [
     "red teaming",
     "penetration testing"
    ],
-   "title_ru": "Определение объема безопасности ИИ: что тестировать при внедрении",
-   "summary_ru": "Тестирование безопасности ИИ без четкого определения объема работ приводит к поверхностному охвату и игнорированию рисков. В этой статье подробно описано, как определить границы, выбрать подходящий тип оценки и привести тестирование на проникновение в ИИ, red teaming и анализ архитектуры в соответствие с решениями, которые действительно имеют значение."
+   "title_ru": "Определение объема безопасности ИИ: что тестировать при развертывании",
+   "summary_ru": "Тестирование безопасности ИИ без четкого определения сферы охвата приводит к поверхностному анализу и игнорированию рисков. В этой статье подробно описано, как определить границы, выбрать правильный тип оценки и привести тестирование на проникновение в ИИ, красные команды и анализ архитектуры в соответствие с решениями, которые действительно имеют значение."
   },
   {
    "id": "809de9f1a424",
@@ -6022,7 +5997,7 @@
    ],
    "category": "offensive_research",
    "published": "2026-09-30T18:45:02Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 36,
    "is_hot": false,
    "tags": [
@@ -6033,6 +6008,28 @@
    ],
    "title_ru": "MCP за рамками спецификации: внутри Codex и Claude Code",
    "summary_ru": "Разработчики инструментов безопасности, такие как Outflank, могут предоставлять возможности ИИ-агентам с помощью протокола контекста модели (MCP). На первый взгляд это кажется простым: определите свои инструменты, напишите короткие описания и верните JSON. Кажется, всё работает нормально, но иногда агент не может найти инструмент, игнорирует ваши…"
+  },
+  {
+   "id": "7ee6f3721d2d",
+   "title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+   "url": "https://arxiv.org/abs/2612.47206v1",
+   "summary": "Bit-Flip Attacks (BFAs) exploit hardware vulnerabilities such as RowHammer to change a small number of model weights in memory, and recent attacks to Large Language Models (LLMs) need only a few to a few tens of flips to degrade the model or to control its answers. Protecting the full model memory…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-29T15:11:21Z",
+   "first_seen": "2026-12-31T06:40:06.462249Z",
+   "importance": 35,
+   "is_hot": false,
+   "tags": [
+    "cs.CR",
+    "cs.AI",
+    "exploit"
+   ],
+   "title_ru": "CAM-Shield: схема избирательной защиты весов для больших языковых моделей от скрытых атак с изменением битов с использованием ассоциативной памяти (CAM)",
+   "summary_ru": "Атаки типа «битовый сбой» (BFA) используют аппаратные уязвимости, такие как RowHammer, для изменения небольшого количества весов модели в памяти, а для недавних атак на большие языковые модели (LLM) требуется всего от нескольких до нескольких десятков сбоев, чтобы ухудшить качество модели или контролировать ее ответы. Защита всей памяти модели…"
   },
   {
    "id": "4ad3397390f1",
@@ -6055,30 +6052,6 @@
    ],
    "title_ru": "Сработала ли моя инъекция? Разрыв между выполнением и обратной связью при косвенной инъекции промптов в «черном ящике»",
    "summary_ru": "Адаптивная косвенная инъекция подсказок (IPI) использует обратную связь, чтобы определить, был ли успешным взлом и как следует действовать дальше. Однако получение обратной связи не обязательно указывает на то, сработала ли инъекция. В условиях «черного ящика» с ограниченной видимостью выполнения целевой агент может выполнить…"
-  },
-  {
-   "id": "e1315ca715a9",
-   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-   "url": "https://arxiv.org/abs/2612.41397v1",
-   "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a…",
-   "source": "arXiv cs.CR (agents)",
-   "sources": [
-    "arXiv cs.CR (agents)"
-   ],
-   "category": "ai_pentest",
-   "published": "2026-12-24T18:37:23Z",
-   "first_seen": "2026-12-25T10:43:39.061993Z",
-   "importance": 35,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "cs.AI",
-    "cs.CL",
-    "mcp",
-    "llm"
-   ],
-   "title_ru": "Атаки на композицию с участием нескольких операторов: новая поверхность атаки в подключаемых инструментариях агентов LLM",
-   "summary_ru": "Подключаемая среда тестирования агента на основе БЯИ расширяет его возможности за счет сторонних компонентов от разных поставщиков, а именно навыков, памяти и инструментов MCP. В предыдущих работах предлагались меры защиты для таких компонентов, но большинство из них применимы только к одному носителю. В этой статье мы раскрываем межплатформенные композиционные атаки, которые…"
   },
   {
    "id": "e7dcba7f02f4",
@@ -6474,30 +6447,6 @@
    "summary_ru": "★314 · Rust · Найдите уязвимости раньше других. Быстрый сканер уязвимостей, написанный полностью на Rust: XSS, SQL-инъекции, утечки секретных данных, CVE зависимостей и настройки AI-агентов."
   },
   {
-   "id": "24817791f262",
-   "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
-   "url": "https://arxiv.org/abs/2611.21577v1",
-   "summary": "Large language model (LLM) applications increasingly act as agents that select and invoke external tools. The Model Context Protocol (MCP) standardizes this interaction by allowing clients to compose tools advertised by multiple servers. However, tool metadata used for discovery and selection is…",
-   "source": "arXiv cs.CR (LLM security)",
-   "sources": [
-    "arXiv cs.CR (LLM security)"
-   ],
-   "category": "llm_security",
-   "published": "2026-11-16T18:49:37Z",
-   "first_seen": "2026-11-17T16:09:34.536458Z",
-   "importance": 35,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "cs.AI",
-    "mcp",
-    "model context protocol",
-    "llm"
-   ],
-   "title_ru": "Когда названия инструментов не являются идентификаторами: измерение ошибочного связывания у поставщиков в ИИ-агентах на основе MCP",
-   "summary_ru": "Приложения на основе больших языковых моделей (LLM) всё чаще выступают в роли агентов, которые выбирают и запускают внешние инструменты. Протокол контекста модели (MCP) стандартизирует это взаимодействие, позволяя клиентам составлять инструменты, предлагаемые несколькими серверами. Однако метаданные инструментов, используемые для поиска и выбора, являются…"
-  },
-  {
    "id": "96396d344e9c",
    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
@@ -6544,6 +6493,30 @@
    "summary_ru": "Наш условный тест финтех-компании доказывает, что ARTEX игнорирует ограничения, основанные на запросах. В отношении AOF защитники должны устанавливать жесткие внешние ограничения. Публикация «Четкие правила, креативные отговорки: чему нас учит использование ARTEX в отношении защитных механизмов» впервые появилась на сайте Unit 42."
   },
   {
+   "id": "e1315ca715a9",
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.41397v1",
+   "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-24T18:37:23Z",
+   "first_seen": "2026-12-25T10:43:39.061993Z",
+   "importance": 34,
+   "is_hot": false,
+   "tags": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "mcp",
+    "llm"
+   ],
+   "title_ru": "Атаки на композицию с участием нескольких операторов: новая поверхность атаки в подключаемых инструментариях агентов LLM",
+   "summary_ru": "Подключаемая среда тестирования агента на основе БЯИ расширяет его возможности за счет сторонних компонентов от разных поставщиков, а именно навыков, памяти и инструментов MCP. В предыдущих работах предлагались меры защиты для таких компонентов, но большинство из них применимы только к одному носителю. В этой статье мы раскрываем межплатформенные композиционные атаки, которые…"
+  },
+  {
    "id": "13da42e35f02",
    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -6587,27 +6560,6 @@
    ],
    "title_ru": "Apple устранила уязвимость нулевого дня в MobileBackup, использовавшуюся в атаках",
    "summary_ru": "Apple выпустила обновления безопасности, устраняющие уязвимость нулевого дня высокого уровня опасности, которая использовалась в «чрезвычайно изощренных» целенаправленных атаках на устройства под управлением iOS. [...]"
-  },
-  {
-   "id": "faf1780da4d8",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a…",
-   "source": "The Hacker News",
-   "sources": [
-    "The Hacker News"
-   ],
-   "category": "news",
-   "published": "2026-12-22T02:39:40Z",
-   "first_seen": "2026-12-22T10:24:26.214213Z",
-   "importance": 34,
-   "is_hot": false,
-   "tags": [
-    "zero-day",
-    "exploited"
-   ],
-   "title_ru": "Apple устраняет уязвимость нулевого дня в iPhone, которая, предположительно, использовалась в целевых атаках",
-   "summary_ru": "В понедельник Apple выпустила новую версию iOS и iPadOS, чтобы устранить уязвимость, которая, по словам компании, могла быть использована в сложных атаках. Уязвимость, зарегистрированная как CVE-2026-145459 (оценка по шкале CVSS: 7,0), затрагивает MobileBackup и может привести к исполнению произвольного кода при обработке…"
   },
   {
    "id": "a1f218ef30ea",
@@ -6742,7 +6694,7 @@
    ],
    "category": "offensive_research",
    "published": "2026-11-10T17:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 34,
    "is_hot": false,
    "tags": [
@@ -6806,28 +6758,6 @@
    "summary_ru": "Команды безопасности, защищающие цифровую государственную инфраструктуру в регионах с ограниченными ресурсами, таких как большая часть стран Африки к югу от Сахары, сталкиваются с гораздо большим количеством оповещений SIEM, чем они могут обработать, при этом у них мало аналитиков и ограниченный бюджет на коммерческие продукты ИИ. Мы представляем систему оперативного обеспечения безопасности с агентами с открытым исходным кодом…"
   },
   {
-   "id": "9b2c4d7d0ff5",
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-   "source": "BleepingComputer",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "category": "news",
-   "published": "2026-12-26T15:32:34Z",
-   "first_seen": "2026-12-26T17:42:50.995609Z",
-   "importance": 33,
-   "is_hot": false,
-   "tags": [
-    "Security",
-    "exploit",
-    "exploited"
-   ],
-   "title_ru": "Coinbase подтверждает факт взлома в Рождество после вывода 80 миллионов долларов в криптовалюте",
-   "summary_ru": "Криптовалютная биржа Coinbase подтвердила, что злоумышленники воспользовались уязвимостью на ее платформе в Рождество, чтобы похитить корпоративные средства, после сообщений о подозрительном выводе криптовалюты на сумму более 86 миллионов долларов. [...]"
-  },
-  {
    "id": "faabdbaed754",
    "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
    "url": "https://arxiv.org/abs/2612.38423v1",
@@ -6848,6 +6778,27 @@
    ],
    "title_ru": "IndicDetX: набор тестов для оценки качества обнаружения в конвейерах обработки текстов на языках Индии",
    "summary_ru": "В конвейерах языковых моделей в Индии обычно используются детекторы до и после модели: они скрывают персональные данные и секретную информацию, блокируют инъекции в промпты, отфильтровывают мошеннические сообщения и модерируют небезопасный контент. Эти детекторы обрабатывают тексты на десятке индийских языков, набранные с использованием местного алфавита, латинских букв и…"
+  },
+  {
+   "id": "faf1780da4d8",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a…",
+   "source": "The Hacker News",
+   "sources": [
+    "The Hacker News"
+   ],
+   "category": "news",
+   "published": "2026-12-22T02:39:40Z",
+   "first_seen": "2026-12-22T10:24:26.214213Z",
+   "importance": 33,
+   "is_hot": false,
+   "tags": [
+    "zero-day",
+    "exploited"
+   ],
+   "title_ru": "Apple устраняет уязвимость нулевого дня в iPhone, которая, предположительно, использовалась в целевых атаках",
+   "summary_ru": "В понедельник Apple выпустила новую версию iOS и iPadOS, чтобы устранить уязвимость, которая, по словам компании, могла быть использована в сложных атаках. Уязвимость, зарегистрированная как CVE-2026-145459 (оценка по шкале CVSS: 7,0), затрагивает MobileBackup и может привести к исполнению произвольного кода при обработке…"
   },
   {
    "id": "0ee6e7d21f06",
@@ -7006,48 +6957,26 @@
    "summary_ru": "Большие языковые модели (LLM) могут писать код описания аппаратного обеспечения, но ответ одной модели редко соответствует требованиям к корректности, синхронизации и безопасности системы на кристалле (SoC). Поэтому в рамках последних исследований большие языковые модели (LLM) используются в агентах, которые планируют, вызывают инструменты автоматизации проектирования электронных схем (EDA), считывают…"
   },
   {
-   "id": "89c144aa7398",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
-   "source": "The Hacker News",
+   "id": "9b2c4d7d0ff5",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "source": "BleepingComputer",
    "sources": [
-    "The Hacker News"
+    "BleepingComputer"
    ],
    "category": "news",
-   "published": "2026-12-25T17:19:21Z",
-   "first_seen": "2026-12-25T18:46:59.730230Z",
+   "published": "2026-12-26T15:32:34Z",
+   "first_seen": "2026-12-26T17:42:50.995609Z",
    "importance": 32,
    "is_hot": false,
    "tags": [
+    "Security",
     "exploit",
     "exploited"
    ],
-   "title_ru": "Хакеры воспользовались уязвимостью в системе обработки депозитов Coinbase для кражи корпоративных средств",
-   "summary_ru": "По словам представителей компании, сегодня злоумышленники воспользовались уязвимостью в системе обработки депозитов Coinbase, чтобы похитить собственные средства криптовалютной биржи. Компания назвала утраченную сумму «небольшой частью» корпоративных средств и заявила, что ошибка была устранена, что доступ к её системам или счетам отсутствовал и что средства клиентов…"
-  },
-  {
-   "id": "359528c45675",
-   "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
-   "url": "https://arxiv.org/abs/2612.36208v1",
-   "summary": "Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes…",
-   "source": "arXiv cs.CR (LLM security)",
-   "sources": [
-    "arXiv cs.CR (LLM security)"
-   ],
-   "category": "llm_security",
-   "published": "2026-12-22T03:30:31Z",
-   "first_seen": "2026-12-23T10:18:46.873330Z",
-   "importance": 32,
-   "is_hot": false,
-   "tags": [
-    "cs.CR",
-    "cs.CL",
-    "cs.LG",
-    "prompt injection"
-   ],
-   "title_ru": "DepthGate: управляемое с учетом глубины управление для разделения инструкций и данных в больших языковых моделях (LLM)",
-   "summary_ru": "Большие языковые модели часто обрабатывают доверенные инструкции, в которых указана задача, и недоверенные данные, содержащие относящийся к задаче контент, в одном и том же контексте. Инъекция подсказок возникает, когда вредоносные инструкции, встроенные в ненадежные данные, перекрывают надежную задачу. Разделение инструкций и данных позволяет…"
+   "title_ru": "Coinbase подтверждает факт взлома в Рождество после вывода 80 миллионов долларов в криптовалюте",
+   "summary_ru": "Криптовалютная биржа Coinbase подтвердила, что злоумышленники воспользовались уязвимостью на ее платформе в Рождество, чтобы похитить корпоративные средства, после сообщений о подозрительном выводе криптовалюты на сумму более 86 миллионов долларов. [...]"
   },
   {
    "id": "159ae7e557ca",
@@ -7126,7 +7055,7 @@
    ],
    "category": "offensive_research",
    "published": "2026-10-27T13:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 32,
    "is_hot": false,
    "tags": [
@@ -7146,7 +7075,7 @@
    ],
    "category": "offensive_research",
    "published": "2026-10-23T16:08:20Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 32,
    "is_hot": false,
    "tags": [
@@ -7155,7 +7084,7 @@
     "ntlm relay"
    ],
    "title_ru": "Подписано, запечатано и передано в стиле NTLM: обход подписи LDAP с помощью повторной аутентификации",
-   "summary_ru": "Годами мы думали, что подписывание LDAP и SMB защищает нас от атак типа «NTLM Relay». Однако мы обнаружили, что оба протокола могут стать мишенями для ретрансляции через повторную аутентификацию на уже захваченном злоумышленником соединении. Подпись по-прежнему применялась, но только с известным злоумышленнику ключом сеанса. Microsoft исправила…"
+   "summary_ru": "Годами мы думали, что подписывание LDAP и SMB защищает нас от NTLM-релейных атак. Однако мы обнаружили, что оба протокола могут стать мишенями для ретрансляции через повторную аутентификацию на уже захваченном злоумышленником соединении. Подпись по-прежнему применялась, но только с известным злоумышленнику ключом сеанса. Microsoft исправила…"
   },
   {
    "id": "507c02812506",
@@ -7168,14 +7097,14 @@
    ],
    "category": "offensive_research",
    "published": "2026-10-06T13:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 32,
    "is_hot": false,
    "tags": [
     "prompt injection"
    ],
    "title_ru": "Почему поверхность атаки ИИ расширяет ваш стек",
-   "summary_ru": "Интеграция ИИ в корпоративные приложения создает риски на всех уровнях стека, а не только на уровне модели. В этой статье описана вся поверхность атаки на ИИ, показано, как инъекция подсказки может привести к краже учетных данных и раскрытию данных между клиентами, а также объясняется, почему изолированные сканеры пропускают большую часть таких уязвимостей."
+   "summary_ru": "Интеграция ИИ в корпоративные приложения создает риски на всех уровнях стека, а не только на уровне модели. В этой статье описана вся поверхность атаки на ИИ, показано, как инъекция промпта может привести к краже учетных данных и раскрытию данных между клиентами, и объясняется, почему изолированные сканеры упускают большую часть этих угроз."
   },
   {
    "id": "e81137fbc70d",
@@ -7221,53 +7150,48 @@
    "summary_ru": "Показатель успешности атак (ASR) — это основной показатель исследований джейлбрейка и внедрения промптов, однако он часто зависит от одного эксперта, одной формулировки каждой атаки и одного прогона выборки. Мы рассматриваем оценку безопасности как процесс измерения и применяем анализ измерительных систем («Gage R&R») и…"
   },
   {
-   "id": "3d8bc285efe3",
-   "title": "EynaExp/reva — REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-   "url": "https://github.com/EynaExp/reva",
-   "summary": "★240 · JavaScript · REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-   "source": "GitHub search (mcp security)",
+   "id": "89c144aa7398",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+   "source": "The Hacker News",
    "sources": [
-    "GitHub search (mcp security)"
+    "The Hacker News"
    ],
-   "category": "llm_security",
-   "published": "2026-12-24T22:15:15Z",
-   "first_seen": "2026-12-27T19:51:02.911912Z",
+   "category": "news",
+   "published": "2026-12-25T17:19:21Z",
+   "first_seen": "2026-12-25T18:46:59.730230Z",
    "importance": 31,
    "is_hot": false,
    "tags": [
-    "ai",
-    "binary-analysis",
-    "docker",
-    "ghidra",
-    "mcp",
-    "radare2",
-    "reverse-engineering",
-    "sandbox"
+    "exploit",
+    "exploited"
    ],
-   "title_ru": "EynaExp/reva — REVA — Обратный инжиниринг чего угодно. Локальная среда для реверс-инжиниринга с ИИ-аналитиком, песочницей для каждого файла и набором инструментов MCP.",
-   "summary_ru": "★196 · JavaScript · REVA — Инструмент для обратного инжиниринга чего угодно. Локальная среда для обратного инжиниринга с ИИ-аналитиком, песочницей для каждого файла и набором инструментов MCP."
+   "title_ru": "Хакеры воспользовались уязвимостью в системе обработки депозитов Coinbase для кражи корпоративных средств",
+   "summary_ru": "По словам представителей компании, сегодня злоумышленники воспользовались уязвимостью в системе обработки депозитов Coinbase, чтобы похитить собственные средства криптовалютной биржи. Компания назвала утраченную сумму «небольшой частью» корпоративных средств и заявила, что ошибка была устранена, что доступ к её системам или счетам отсутствовал и что средства клиентов…"
   },
   {
-   "id": "5473358ee3be",
-   "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
-   "url": "https://arxiv.org/abs/2612.41517v1",
-   "summary": "Autonomous penetration-testing agents have shifted cyberattacks from human-guided workflows to near machine-speed campaigns. Powered by LLMs and tool-use harnesses, these agents probe, exploit, and move laterally around the clock across parallel workers at low marginal cost, while human defenders…",
-   "source": "arXiv cs.CR (agents)",
+   "id": "359528c45675",
+   "title": "DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs",
+   "url": "https://arxiv.org/abs/2612.36208v1",
+   "summary": "Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted task. Instruction-data separation makes…",
+   "source": "arXiv cs.CR (LLM security)",
    "sources": [
-    "arXiv cs.CR (agents)"
+    "arXiv cs.CR (LLM security)"
    ],
-   "category": "ai_pentest",
-   "published": "2026-12-24T20:17:42Z",
-   "first_seen": "2026-12-29T07:18:32.592311Z",
+   "category": "llm_security",
+   "published": "2026-12-22T03:30:31Z",
+   "first_seen": "2026-12-23T10:18:46.873330Z",
    "importance": 31,
    "is_hot": false,
    "tags": [
     "cs.CR",
-    "cs.AI",
-    "exploit"
+    "cs.CL",
+    "cs.LG",
+    "prompt injection"
    ],
-   "title_ru": "AgentTreadmill: масштабируемая и устойчивая сетевая дезинформация против агентов ИИ",
-   "summary_ru": "Автономные агенты для тестирования на проникновение перевели кибератаки с процессов, управляемых человеком, на кампании, выполняемые почти со скоростью машины. Благодаря использованию больших языковых моделей (LLM) и инструментов эти агенты круглосуточно проводят зондирование, эксплуатируют уязвимости и перемещаются по сети, задействуя параллельные процессы с низкими предельными издержками, в то время как люди, отвечающие за защиту…"
+   "title_ru": "DepthGate: управляемое с учетом глубины управление для разделения инструкций и данных в больших языковых моделях (LLM)",
+   "summary_ru": "Большие языковые модели часто обрабатывают доверенные инструкции, в которых указана задача, и недоверенные данные, содержащие относящийся к задаче контент, в одном и том же контексте. Инъекция подсказок возникает, когда вредоносные инструкции, встроенные в ненадежные данные, перекрывают надежную задачу. Разделение инструкций и данных позволяет…"
   },
   {
    "id": "e07d3d2130f4",
@@ -7883,7 +7807,7 @@
    ],
    "category": "tools_c2",
    "published": "2026-10-25T20:00:15Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 31,
    "is_hot": false,
    "tags": [
@@ -7892,34 +7816,7 @@
     "mcp"
    ],
    "title_ru": "BishopFox/sliver версии 1.7.9",
-   "summary_ru": "Sliver v1.7.9 ориентирован на более компактные импланты. Сгенерированные импланты для выпуска занимают меньше места. Обновлены встроенные инструменты сборки Go и Garble. Теперь при генерации имплантов обнаруживается больше ошибок в сгенерированном коде. Вы можете выбрать имплант по названию при подготовке из скриптов, а мост MCP остается…"
-  },
-  {
-   "id": "c86209dea419",
-   "title": "Abuse With RMMs: The Needle in a Haystack",
-   "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
-   "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "sources": [
-    "Unit 42"
-   ],
-   "category": "threat_intel",
-   "published": "2026-12-28T15:00:14Z",
-   "first_seen": "2026-12-28T22:36:46.387262Z",
-   "importance": 30,
-   "is_hot": false,
-   "tags": [
-    "Malware",
-    "Threat Research",
-    "Cryptominers",
-    "cyber espionage",
-    "DLL Sideloading",
-    "lure",
-    "PowerShell",
-    "exploit"
-   ],
-   "title_ru": "Злоупотребление с использованием RMM: иголка в стоге сена",
-   "summary_ru": "Узнайте, как злоумышленники используют легитимные инструменты RMM, такие как ScreenConnect и AnyDesk, для распространения вредоносного ПО, и как защитники могут выявлять случаи злонамеренного использования RMM. Публикация «Злоупотребление инструментами RMM: иголка в стоге сена» впервые появилась на сайте Unit 42."
+   "summary_ru": "Sliver v1.7.9 фокусируется на более компактных имплантах. Сгенерированные импланты для выпуска занимают меньше места. Встроенные инструменты сборки Go и Garble были обновлены, а процесс генерации имплантов теперь выявляет больше ошибок в сгенерированном коде. Вы можете выбрать имплант по названию при подготовке из скриптов, а мост MCP остается…"
   },
   {
    "id": "2134f2311dc4",
@@ -7943,6 +7840,55 @@
    ],
    "title_ru": "Пересматривают ли языковые модели безопасность при изменении задачи?",
    "summary_ru": "Согласование с требованиями безопасности обучает большие языковые модели (LLM) отклонять вредоносные запросы, сохраняя при этом полезность при выполнении безобидных задач. Чтобы провести это различие, LLM должна учитывать как содержание запроса, так и то, что пользователь просит ее сделать. Например, перевод вопроса об опасной деятельности может быть…"
+  },
+  {
+   "id": "3d8bc285efe3",
+   "title": "EynaExp/reva — REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
+   "url": "https://github.com/EynaExp/reva",
+   "summary": "★240 · JavaScript · REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
+   "source": "GitHub search (mcp security)",
+   "sources": [
+    "GitHub search (mcp security)"
+   ],
+   "category": "llm_security",
+   "published": "2026-12-24T22:15:15Z",
+   "first_seen": "2026-12-27T19:51:02.911912Z",
+   "importance": 30,
+   "is_hot": false,
+   "tags": [
+    "ai",
+    "binary-analysis",
+    "docker",
+    "ghidra",
+    "mcp",
+    "radare2",
+    "reverse-engineering",
+    "sandbox"
+   ],
+   "title_ru": "EynaExp/reva — REVA — Обратный инжиниринг чего угодно. Локальная среда для реверс-инжиниринга с ИИ-аналитиком, песочницей для каждого файла и набором инструментов MCP.",
+   "summary_ru": "★196 · JavaScript · REVA — Инструмент для обратного инжиниринга чего угодно. Локальная среда для обратного инжиниринга с ИИ-аналитиком, песочницей для каждого файла и набором инструментов MCP."
+  },
+  {
+   "id": "5473358ee3be",
+   "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
+   "url": "https://arxiv.org/abs/2612.41517v1",
+   "summary": "Autonomous penetration-testing agents have shifted cyberattacks from human-guided workflows to near machine-speed campaigns. Powered by LLMs and tool-use harnesses, these agents probe, exploit, and move laterally around the clock across parallel workers at low marginal cost, while human defenders…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-24T20:17:42Z",
+   "first_seen": "2026-12-29T07:18:32.592311Z",
+   "importance": 30,
+   "is_hot": false,
+   "tags": [
+    "cs.CR",
+    "cs.AI",
+    "exploit"
+   ],
+   "title_ru": "AgentTreadmill: масштабируемая и устойчивая сетевая дезинформация против агентов ИИ",
+   "summary_ru": "Автономные агенты для тестирования на проникновение перевели кибератаки с процессов, управляемых человеком, на кампании, выполняемые почти со скоростью машины. Благодаря использованию больших языковых моделей (LLM) и инструментов эти агенты круглосуточно проводят зондирование, эксплуатируют уязвимости и перемещаются по сети, задействуя параллельные процессы с низкими предельными издержками, в то время как люди, отвечающие за защиту…"
   },
   {
    "id": "d888781c5acc",
@@ -8010,29 +7956,6 @@
    "summary_ru": "В среду Агентство США по кибербезопасности и безопасности инфраструктуры (CISA) добавило четыре уязвимости, затрагивающие Six Apart Movable Type и Quantum CatDV Server, в свой каталог известных эксплуатируемых уязвимостей (KEV), сославшись на доказательства их активной эксплуатации. Уязвимости перечислены ниже —…"
   },
   {
-   "id": "9a2a17667ec2",
-   "title": "Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study",
-   "url": "https://arxiv.org/abs/2612.35982v1",
-   "summary": "Large Language Model (LLM) agents are increasingly used for vulnerability detection. They often leverage confidence filters and non-neutral prompts, e.g., instructing the model to act like an expert, telling it that a vulnerability is present, or framing the task as identifying \"the one real bug\"…",
-   "source": "arXiv cs.CR (agents)",
-   "sources": [
-    "arXiv cs.CR (agents)"
-   ],
-   "category": "ai_pentest",
-   "published": "2026-12-21T23:01:21Z",
-   "first_seen": "2026-12-23T10:18:46.873330Z",
-   "importance": 30,
-   "is_hot": false,
-   "tags": [
-    "cs.SE",
-    "cs.CR",
-    "llm",
-    "agentic"
-   ],
-   "title_ru": "Стратегии подсказок и фильтрация достоверности при выявлении уязвимостей агентных больших языковых моделей: эмпирическое исследование",
-   "summary_ru": "Агенты на основе больших языковых моделей (LLM) все чаще используются для обнаружения уязвимостей. Они часто используют фильтры достоверности и ненейтральные подсказки, например, инструктируют модель действовать как эксперт, сообщают ей о наличии уязвимости или формулируют задачу как выявление «единственной реальной ошибки»…"
-  },
-  {
    "id": "390326f9b869",
    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
@@ -8079,34 +8002,6 @@
    "summary_ru": "TL;DR: Я выпускаю Manticore — кроссплатформенную библиотеку Go с открытым исходным кодом, которая поможет людям создавать инструменты для атаки и защиты. Она сочетает в себе высокоуровневые клиенты для выполнения стандартных задач с точным контролем поведения протокола, что позволяет операторам понимать, что их инструменты передают по сети. Я…"
   },
   {
-   "id": "24b3e7c01273",
-   "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
-   "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
-   "summary": "We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels. The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "sources": [
-    "Unit 42"
-   ],
-   "category": "threat_intel",
-   "published": "2026-11-16T23:00:55Z",
-   "first_seen": "2026-11-17T03:57:48.829022Z",
-   "importance": 30,
-   "is_hot": false,
-   "tags": [
-    "Malware",
-    "Threat Research",
-    "backdoor",
-    "Credential Harvesting",
-    "data exfiltration",
-    "DLL Sideloading",
-    "phishing",
-    "shellcode",
-    "c2"
-   ],
-   "title_ru": "QUIC и скрытность: новые троянцы-RAT на базе HTTP/3 атакуют правительства стран Юго-Восточной Азии",
-   "summary_ru": "Мы раскрываем кампанию кибершпионажа в Юго-Восточной Азии, в которой используются RAT PerfectPioneer, модульный KUKURAT и скрытые каналы связи HTTP/3 C2. Публикация «QUIC и скрытность: новые трояны с удаленным доступом на базе HTTP/3, нацеленные на правительства стран Юго-Восточной Азии» впервые появилась на сайте Unit 42."
-  },
-  {
    "id": "99763a26a718",
    "title": "projectdiscovery/nuclei-templates v10.5.5 — Nuclei Templates v10.5.5 – Year-End Release Notes",
    "url": "https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.5",
@@ -8117,7 +8012,7 @@
    ],
    "category": "exploits_poc",
    "published": "2026-11-12T05:28:27Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 30,
    "is_hot": false,
    "tags": [
@@ -8138,7 +8033,7 @@
    ],
    "category": "offensive_research",
    "published": "2026-11-11T17:38:46Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 30,
    "is_hot": false,
    "tags": [
@@ -8159,41 +8054,19 @@
    ],
    "category": "offensive_research",
    "published": "2026-11-04T17:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 30,
    "is_hot": false,
    "tags": [
     "Blog",
     "Research & Tradecraft",
-    "Active Directory",
-    "Attack techniques",
     "Attack paths",
+    "Attack techniques",
+    "Active Directory",
     "active directory"
    ],
    "title_ru": "Mi Scusi, My SCSI: злоупотребление целевым сервером iSCSI",
    "summary_ru": "TL;DR – перечисление правильных строк подключения позволяет вам выдавать себя за инициатора iSCSI и получать доступ ко всему, что хранится на общем виртуальном жестком диске. Благодарности Как всегда, я хочу отметить предыдущую работу, проделанную коллегами: Химаншу Двиведи – который выступил с докладом на BlackHat еще в 2005 году (!!) по…"
-  },
-  {
-   "id": "7b21112dc675",
-   "title": "Red Team AI Skills",
-   "url": "https://www.outflank.nl/blog/2026/09/02/red-team-ai-skills/",
-   "summary": "Today, SpecterOps released a new open-source skills marketplace for offensive security research and red team operations. We are proud to have collaborated on this project over the last few weeks and hope more teams will join now that it’s public. The initial release includes plugins for Fortra’s…",
-   "source": "Outflank",
-   "sources": [
-    "Outflank"
-   ],
-   "category": "offensive_research",
-   "published": "2026-09-02T17:55:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
-   "importance": 30,
-   "is_hot": false,
-   "tags": [
-    "Uncategorized",
-    "AI",
-    "red team"
-   ],
-   "title_ru": "Навыки ИИ Красной команды",
-   "summary_ru": "Сегодня SpectreOps выпустила новый рынок навыков с открытым исходным кодом для наступательных исследований в области безопасности и операций красной команды. Мы гордимся тем, что сотрудничали над этим проектом в течение последних нескольких недель, и надеемся, что теперь, когда он станет общедоступным, к нему присоединится больше команд. Первоначальный выпуск включает плагины для Fortra…"
   },
   {
    "id": "5cd5cf6841d9",
@@ -8243,28 +8116,6 @@
    "summary_ru": "Согласно новым данным SOCRadar, кампания по массовой эксплуатации атаковала тысячи конечных точек Citrix NetScaler с использованием уже исправленной уязвимости обхода аутентификации. В ходе операции, состоявшейся 24 декабря 2026 года, было просканировано 9337 конечных точек Citrix NetScaler, расположенных в 69 странах…"
   },
   {
-   "id": "18926e278d9c",
-   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-   "source": "BleepingComputer",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "category": "news",
-   "published": "2026-12-30T12:51:52Z",
-   "first_seen": "2026-12-30T17:05:48.116755Z",
-   "importance": 29,
-   "is_hot": false,
-   "tags": [
-    "Linux",
-    "Security",
-    "privilege escalation"
-   ],
-   "title_ru": "Уязвимость 26-летней Linux glibc дает хакерам root-права в большинстве дистрибутивов",
-   "summary_ru": "26-летняя ошибка локального повышения привилегий в библиотеке GNU C (glibc) позволяет непривилегированным локальным злоумышленникам получить root-права при установках по умолчанию основных дистрибутивов Linux. [...]"
-  },
-  {
    "id": "fe77d07c53a1",
    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
@@ -8283,6 +8134,33 @@
    ],
    "title_ru": "PaperCut выпускает срочные патчи после того, как злоумышленники использовали цепочку из 4 уязвимостей для удаленного выполнения кода",
    "summary_ru": "PaperCut выпустила обновления безопасности для своего программного обеспечения управления печатью NG и MF после того, как злоумышленники связали до четырех уязвимостей для удаленного запуска кода на серверах с выходом в Интернет, сообщила компания. Обновления версий 26.0.8 и 25.0.15 вышли сегодня и устраняют семь уязвимостей, две из которых…"
+  },
+  {
+   "id": "c86209dea419",
+   "title": "Abuse With RMMs: The Needle in a Haystack",
+   "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
+   "source": "Unit 42",
+   "sources": [
+    "Unit 42"
+   ],
+   "category": "threat_intel",
+   "published": "2026-12-28T15:00:14Z",
+   "first_seen": "2026-12-28T22:36:46.387262Z",
+   "importance": 29,
+   "is_hot": false,
+   "tags": [
+    "Malware",
+    "Threat Research",
+    "Cryptominers",
+    "cyber espionage",
+    "DLL Sideloading",
+    "lure",
+    "PowerShell",
+    "exploit"
+   ],
+   "title_ru": "Злоупотребление с использованием RMM: иголка в стоге сена",
+   "summary_ru": "Узнайте, как злоумышленники используют легитимные инструменты RMM, такие как ScreenConnect и AnyDesk, для распространения вредоносного ПО, и как защитники могут выявлять случаи злонамеренного использования RMM. Публикация «Злоупотребление инструментами RMM: иголка в стоге сена» впервые появилась на сайте Unit 42."
   },
   {
    "id": "ccc1174fc5fd",
@@ -8355,6 +8233,29 @@
    "summary_ru": "<p>Неизвестный хеш. Примерно через час&nbsp;— новый режим Hashcat. В этом блоге мы подробно расскажем о том, как LLM помогла ему превратить хеш Cisco $14$ в модуль Hashcat с ускорением на GPU, который теперь является частью официального проекта.</p>"
   },
   {
+   "id": "9a2a17667ec2",
+   "title": "Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study",
+   "url": "https://arxiv.org/abs/2612.35982v1",
+   "summary": "Large Language Model (LLM) agents are increasingly used for vulnerability detection. They often leverage confidence filters and non-neutral prompts, e.g., instructing the model to act like an expert, telling it that a vulnerability is present, or framing the task as identifying \"the one real bug\"…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-21T23:01:21Z",
+   "first_seen": "2026-12-23T10:18:46.873330Z",
+   "importance": 29,
+   "is_hot": false,
+   "tags": [
+    "cs.SE",
+    "cs.CR",
+    "llm",
+    "agentic"
+   ],
+   "title_ru": "Стратегии подсказок и фильтрация достоверности при выявлении уязвимостей агентных больших языковых моделей: эмпирическое исследование",
+   "summary_ru": "Агенты на основе больших языковых моделей (LLM) все чаще используются для обнаружения уязвимостей. Они часто используют фильтры достоверности и ненейтральные подсказки, например, инструктируют модель действовать как эксперт, сообщают ей о наличии уязвимости или формулируют задачу как выявление «единственной реальной ошибки»…"
+  },
+  {
    "id": "64132df52bb7",
    "title": "Limbo0x01/osm — The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
    "url": "https://github.com/Limbo0x01/osm",
@@ -8381,28 +8282,6 @@
    ],
    "title_ru": "Limbo0x01/osm — терминальный ИИ-агент для программ вознаграждения за обнаружение уязвимостей, пентестинга и CTF. Команды в песочнице, любая модель (локальная или API), флаги, проверенные на основе реальных результатов, обучение на основе успешных действий. Написан полностью на Go, без сторонних зависимостей.",
    "summary_ru": "★34 · Go · Терминальный ИИ-агент для программ вознаграждения за обнаружение уязвимостей, пентестинга и CTF. Команды в «песочнице», любая модель (локальная или API), флаги, проверенные на основе реальных результатов, обучение на основе успешных действий. Чистый Go, нулевые зависимости."
-  },
-  {
-   "id": "b7b11506069f",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-   "source": "BleepingComputer",
-   "sources": [
-    "BleepingComputer"
-   ],
-   "category": "news",
-   "published": "2026-12-21T03:53:54Z",
-   "first_seen": "2026-12-21T10:46:38.932306Z",
-   "importance": 29,
-   "is_hot": false,
-   "tags": [
-    "Security",
-    "exploited",
-    "authentication bypass"
-   ],
-   "title_ru": "Сообщается, что критическая уязвимость Keycloak использовалась для взлома учетных записей",
-   "summary_ru": "Сообщается, что в атаках используется критическая уязвимость обхода аутентификации Keycloak, позволяющая злоумышленникам захватывать учетные записи пользователей, включая учетные записи администраторов, без знания их паролей и прохождения многофакторной аутентификации (MFA). [...]"
   },
   {
    "id": "d8320cc8fcca",
@@ -8931,7 +8810,7 @@
    ],
    "category": "tools_c2",
    "published": "2026-09-03T17:53:42Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 29,
    "is_hot": false,
    "tags": [
@@ -8941,6 +8820,28 @@
    ],
    "title_ru": "BishopFox/Сливер v1.7.7",
    "summary_ru": "## Что изменилось * feat(client): добавьте сценарий OPFOR CNA BOF от @moloch - в https://github.com/BishopFox/sliver/pull/2352 * Улучшения в обработке Windows/оболочки от @moloch - в https://github.com/BishopFox/sliver/pull/2353 * Переработан жизненный цикл переадресации обратного порта и покрытие E2E от @молох--…"
+  },
+  {
+   "id": "18926e278d9c",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "source": "BleepingComputer",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "category": "news",
+   "published": "2026-12-30T12:51:52Z",
+   "first_seen": "2026-12-30T17:05:48.116755Z",
+   "importance": 28,
+   "is_hot": false,
+   "tags": [
+    "Linux",
+    "Security",
+    "privilege escalation"
+   ],
+   "title_ru": "Уязвимость 26-летней Linux glibc дает хакерам root-права в большинстве дистрибутивов",
+   "summary_ru": "26-летняя ошибка локального повышения привилегий в библиотеке GNU C (glibc) позволяет непривилегированным локальным злоумышленникам получить root-права при установках по умолчанию основных дистрибутивов Linux. [...]"
   },
   {
    "id": "d14e48f31889",
@@ -8983,53 +8884,6 @@
    ],
    "title_ru": "Google подтверждает, что хакеры украли код модели искусственного интеллекта Gemini 4 во время рождественской кибератаки",
    "summary_ru": "Во вторник компания Google сообщила, что неизвестный злоумышленник воспользовался уязвимостью, связанной с учетными данными сотрудника, чтобы проникнуть в среду тестирования и украсть копии кода Gemini 4 Hydrogen and Carbon. Кибер-вторжение, произошедшее 24 и 25 декабря 2026 года, было нацелено на автономное облачное тестирование…"
-  },
-  {
-   "id": "1c6d101dbb34",
-   "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
-   "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
-   "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first appeared on Hackers Arise .",
-   "source": "Hackers-Arise",
-   "sources": [
-    "Hackers-Arise"
-   ],
-   "category": "red_team_ref",
-   "published": "2026-12-29T15:25:36Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 28,
-   "is_hot": false,
-   "tags": [
-    "Drone Hacking",
-    "CyberSecurity",
-    "drone hacking",
-    "Drone Pentesting",
-    "Drone Security",
-    "Embedded Systems Security",
-    "Firmware Analysis",
-    "hardware hacking"
-   ],
-   "title_ru": "Взлом дронов: создание набора инструментов для взлома дронов",
-   "summary_ru": "Мы показали, как добавить раздел «Дроны и БПЛА» в Kali Linux, установить соответствующие инструменты и использовать команды MAVLink для работы с симулятором дронов. Статья «Взлом дронов: создание набора инструментов для взлома дронов» впервые появилась на сайте Hackers Arise."
-  },
-  {
-   "id": "5c20871dabb9",
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV)…",
-   "source": "The Hacker News",
-   "sources": [
-    "The Hacker News"
-   ],
-   "category": "news",
-   "published": "2026-12-29T12:03:05Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 28,
-   "is_hot": false,
-   "tags": [
-    "exploited"
-   ],
-   "title_ru": "CISA предупреждает об активных атаках с использованием недостатков программного обеспечения SonicWall, Movable Type и Rocket",
-   "summary_ru": "Агентство кибербезопасности и безопасности инфраструктуры США (CISA) в понедельник добавило в список известных эксплуатируемых уязвимостей (KEV) три уязвимости безопасности, затрагивающих устройства Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) и эмулятор Rocket Software Rocket Terminal…"
   },
   {
    "id": "28c1c0e3862a",
@@ -9096,49 +8950,26 @@
    "summary_ru": "В этой работе мы изучаем защиту от джейлбрейка во время инференса, направленную против мультимодальных атак на мультимодальные модели «зрение-язык» (VLM). Существующие методы защиты часто оценивают риск джейлбрейка непосредственно в исходном скрытом пространстве или производных от него подпространствах, а затем применяют фиксированные меры вмешательства. У таких подходов есть два недостатка.…"
   },
   {
-   "id": "ec2f1ac45d65",
-   "title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
-   "url": "https://arxiv.org/abs/2612.39982v1",
-   "summary": "Integrated sensing and communication (ISAC) enables simultaneous data transmission and environmental sensing by exploiting shared wireless resources, including spectrum, waveforms, and hardware. However, this integration also creates a joint attack surface, where an adversary may eavesdrop on,…",
-   "source": "arXiv cs.CR (agents)",
+   "id": "b7b11506069f",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+   "source": "BleepingComputer",
    "sources": [
-    "arXiv cs.CR (agents)"
+    "BleepingComputer"
    ],
-   "category": "ai_pentest",
-   "published": "2026-12-23T21:14:50Z",
-   "first_seen": "2026-12-25T10:43:39.061993Z",
+   "category": "news",
+   "published": "2026-12-21T03:53:54Z",
+   "first_seen": "2026-12-21T10:46:38.932306Z",
    "importance": 28,
    "is_hot": false,
    "tags": [
-    "cs.CR",
-    "agentic"
+    "Security",
+    "exploited",
+    "authentication bypass"
    ],
-   "title_ru": "Мультимодальный агентный ИИ для унифицированной идентификации атак в системах ISAC",
-   "summary_ru": "Интегрированное зондирование и связь (ISAC) обеспечивает одновременную передачу данных и зондирование окружающей среды за счет использования общих беспроводных ресурсов, включая спектр, сигналы и аппаратное обеспечение. Однако такая интеграция также создает общую поверхность атаки, где злоумышленник может перехватывать…"
-  },
-  {
-   "id": "f820af7b4d9c",
-   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
-   "source": "Microsoft Threat Intelligence",
-   "sources": [
-    "Microsoft Threat Intelligence"
-   ],
-   "category": "threat_intel",
-   "published": "2026-12-23T02:43:08Z",
-   "first_seen": "2026-12-23T10:18:46.873330Z",
-   "importance": 28,
-   "is_hot": false,
-   "tags": [
-    "CVE-2026-143945",
-    "Node.js",
-    "Remote code execution",
-    "Vulnerability",
-    "remote code execution"
-   ],
-   "title_ru": "Защита от критической уязвимости JSON.parse в Node.js",
-   "summary_ru": "Уязвимость CVE-2026-143945 позволяет неаутентифицированным злоумышленникам вызывать сбои в работе приложений Node.js и, при определенных условиях, выполнять код. Узнайте, как находить, исправлять и защищать уязвимые приложения. Публикация «Защита от критической уязвимости JSON.parse в Node.js» впервые появилась в блоге Microsoft Security Blog."
+   "title_ru": "Сообщается, что критическая уязвимость Keycloak использовалась для взлома учетных записей",
+   "summary_ru": "Сообщается, что в атаках используется критическая уязвимость обхода аутентификации Keycloak, позволяющая злоумышленникам захватывать учетные записи пользователей, включая учетные записи администраторов, без знания их паролей и прохождения многофакторной аутентификации (MFA). [...]"
   },
   {
    "id": "5a0b28918bc1",
@@ -9262,12 +9093,14 @@
    ],
    "category": "offensive_research",
    "published": "2026-11-12T14:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 28,
    "is_hot": false,
    "tags": [
     "entra"
-   ]
+   ],
+   "title_ru": "Внутри Cirro: перечисление в качестве гостя с ограниченным доступом",
+   "summary_ru": "Самые строгие гостевые настройки Entra ID блокируют список каталогов, но гости по-прежнему могут читать свойства приложения, просматривая известные идентификаторы приложений. Бишоп Фокс объясняет, как это работает, как Cirro v1.4.0 автоматизирует это, риск перехвата URL-адреса ответа и что следует отслеживать защитникам."
   },
   {
    "id": "3e087d85d9c6",
@@ -9280,12 +9113,14 @@
    ],
    "category": "offensive_research",
    "published": "2026-11-10T14:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 28,
    "is_hot": false,
    "tags": [
     "exploit"
-   ]
+   ],
+   "title_ru": "Оценка безопасности ИИ: шестиэтапный стандарт комплексной оценки",
+   "summary_ru": "Многие оценки безопасности ИИ представляют собой автоматическое сканирование или аудит контрольных списков, которые упускают из виду серьезные риски: когда выходные данные модели становятся запросами к базе данных, вызовами API и действиями агентов. В этом посте изложен шестиэтапный стандарт полного стека, который проверяет цепочки эксплойтов и обеспечивает структурные исправления."
   },
   {
    "id": "72ee2116a054",
@@ -9298,7 +9133,7 @@
    ],
    "category": "offensive_research",
    "published": "2026-10-17T20:41:40Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 28,
    "is_hot": false,
    "tags": [
@@ -9311,24 +9146,51 @@
    "summary_ru": "Последнее обновление: 19 октября 2026 г., 16:45 UTC. Злоумышленник использовал скомпрометированные учетные данные, принадлежащие ConnectWise Cloud Backup (ранее SkyKick), для входа в клиенты Microsoft 365. Учетные данные принадлежат самому приложению, поэтому злоумышленник унаследовал предоставленные ему разрешения…"
   },
   {
-   "id": "488180969009",
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal…",
+   "id": "1c6d101dbb34",
+   "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+   "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+   "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first appeared on Hackers Arise .",
+   "source": "Hackers-Arise",
+   "sources": [
+    "Hackers-Arise"
+   ],
+   "category": "red_team_ref",
+   "published": "2026-12-29T15:25:36Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
+   "importance": 27,
+   "is_hot": false,
+   "tags": [
+    "Drone Hacking",
+    "CyberSecurity",
+    "drone hacking",
+    "Drone Pentesting",
+    "Drone Security",
+    "Embedded Systems Security",
+    "Firmware Analysis",
+    "hardware hacking"
+   ],
+   "title_ru": "Взлом дронов: создание набора инструментов для взлома дронов",
+   "summary_ru": "Мы показали, как добавить раздел «Дроны и БПЛА» в Kali Linux, установить соответствующие инструменты и использовать команды MAVLink для работы с симулятором дронов. Статья «Взлом дронов: создание набора инструментов для взлома дронов» впервые появилась на сайте Hackers Arise."
+  },
+  {
+   "id": "5c20871dabb9",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV)…",
    "source": "The Hacker News",
    "sources": [
     "The Hacker News"
    ],
    "category": "news",
-   "published": "2026-12-30T07:57:59Z",
-   "first_seen": "2026-12-30T17:05:48.116755Z",
+   "published": "2026-12-29T12:03:05Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
    "importance": 27,
    "is_hot": false,
    "tags": [
-    "c2"
+    "exploited"
    ],
-   "title_ru": "Тысячи iPhone заражены вредоносным ПО, которое считывает адреса C2, скрытые в логотипах брендов",
-   "summary_ru": "Была замечена активная кампания с использованием украденных изображений известных логотипов для сокрытия серверов управления и контроля (C2) похитителя данных, который в конце декабря 2026 года заразил тысячи iPhone в более чем 90 странах и территориях. Похититель, получивший название P7, способен украсть…"
+   "title_ru": "CISA предупреждает об активных атаках с использованием недостатков программного обеспечения SonicWall, Movable Type и Rocket",
+   "summary_ru": "Агентство кибербезопасности и безопасности инфраструктуры США (CISA) в понедельник добавило в список известных эксплуатируемых уязвимостей (KEV) три уязвимости безопасности, затрагивающих устройства Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) и эмулятор Rocket Software Rocket Terminal…"
   },
   {
    "id": "e07e9d1d51b0",
@@ -9350,69 +9212,6 @@
    ],
    "title_ru": "EvilBench: сравнение автономных агентов красной команды с реальными бизнес-последствиями",
    "summary_ru": "Могут ли автономные агенты красной команды превратить технический компромисс в конкретные последствия для бизнеса? Агент может изменить банковские реквизиты поставщика, но не сможет перенаправить ни одного платежа, поскольку он неправильно понимает правила расчетов организации. Достижение таких результатов требует совместных рассуждений…"
-  },
-  {
-   "id": "f1cac3a4ec89",
-   "title": "Signals Intelligence Forensics: Tracking All Bluetooth and BLE Devices in Your Physical Environment, Part 1",
-   "url": "https://hackers-arise.com/signals-intelligence-forensics-tracking-all-bluetooth-and-ble-devices-in-your-physical-environment-part-1/",
-   "summary": "Welcome back, my aspiring cyberwarriors! The team at Hackers-Arise has been doing forensic investigations for a number of years and in recent years, the number of attacks against Bluetooth-enabled devices has increased dramatically. This includes speakers, lights, garage door openers, and just…",
-   "source": "Hackers-Arise",
-   "sources": [
-    "Hackers-Arise"
-   ],
-   "category": "red_team_ref",
-   "published": "2026-12-28T15:10:56Z",
-   "first_seen": "2026-12-28T22:36:46.387262Z",
-   "importance": 27,
-   "is_hot": false,
-   "tags": [
-    "Digital Forensics",
-    "SDR/Signals Intelligence"
-   ],
-   "title_ru": "Радиоэлектронная разведка: отслеживание всех устройств Bluetooth и BLE в вашей физической среде, часть 1",
-   "summary_ru": "С возвращением, мои начинающие кибервоины! Команда Hackers-Arise уже много лет проводит криминалистические расследования, и в последние годы количество атак на устройства с поддержкой Bluetooth резко возросло. Речь идет о колонках, светильниках, устройствах для открывания гаражных ворот и многом другом…"
-  },
-  {
-   "id": "fdafb3598563",
-   "title": "Privacy-Preserving Edge-Cloud Agent Collaboration through Commitment-Boundary Verification",
-   "url": "https://arxiv.org/abs/2612.44822v1",
-   "summary": "Tool-augmented agents acting on private user records under complex policies face a sharp tension between cloud privacy exposure and standalone edge policy errors. Existing privacy-preserving frameworks adopt redacted cloud planning, inducing a structural deadlock. Removing sensitive entities and…",
-   "source": "arXiv cs.CR (agents)",
-   "sources": [
-    "arXiv cs.CR (agents)"
-   ],
-   "category": "ai_pentest",
-   "published": "2026-12-28T13:13:29Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 27,
-   "is_hot": false,
-   "tags": [
-    "cs.CR"
-   ],
-   "title_ru": "Совместная работа агентов периферийного облака с сохранением конфиденциальности посредством проверки границ обязательств",
-   "summary_ru": "Агенты с расширенными инструментами, работающие с личными записями пользователей в соответствии со сложными политиками, сталкиваются с резким противоречием между раскрытием конфиденциальности в облаке и ошибками отдельных пограничных политик. Существующие системы сохранения конфиденциальности используют отредактированное облачное планирование, что приводит к структурному тупику. Удаление конфиденциальных объектов и…"
-  },
-  {
-   "id": "1336b1fbc6ea",
-   "title": "Gibberish Detector: High-Accuracy Text Classification Model",
-   "url": "https://arxiv.org/abs/2612.44778v1",
-   "summary": "Before the generative AI era, Gibberish Detector was built to keep gibberish out of conversational chatbots. Its use has since grown far beyond anything it was built for. Meant to check what people type, this small classifier has over 12 million downloads and today judges what language models…",
-   "source": "arXiv cs.CR (agents)",
-   "sources": [
-    "arXiv cs.CR (agents)"
-   ],
-   "category": "ai_pentest",
-   "published": "2026-12-28T12:43:23Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 27,
-   "is_hot": false,
-   "tags": [
-    "cs.CL",
-    "cs.CR",
-    "cs.LG"
-   ],
-   "title_ru": "Детектор тарабарщины: высокоточная модель классификации текста",
-   "summary_ru": "До эпохи генеративного искусственного интеллекта программа Gibberish Detector была создана для того, чтобы не допускать попадания тарабарщины в диалоговые чат-боты. С тех пор его использование вышло далеко за пределы того, для чего он был создан. Этот небольшой классификатор, предназначенный для проверки того, что люди печатают, скачан более 12 миллионов раз и сегодня определяет, какие языковые модели…"
   },
   {
    "id": "dfb8ee484677",
@@ -9437,26 +9236,49 @@
    "summary_ru": "Протоколы агентов LLM без сохранения состояния организуют передачу данных между инструментами, управляемыми отдельными организациями, раскрывая три возрастающих режима безопасности: (I) содержащий ненадежную или быстро внедряемую ретрансляцию, когда партнеры действуют честно, (II) вынесение решений по спорам об отказе от исполнения без доверия…"
   },
   {
-   "id": "8456a9374c10",
-   "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
-   "url": "https://arxiv.org/abs/2612.38059v1",
-   "summary": "Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity involving Hugging Face highlights the need to consider risks…",
-   "source": "arXiv cs.CR (LLM security)",
+   "id": "ec2f1ac45d65",
+   "title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
+   "url": "https://arxiv.org/abs/2612.39982v1",
+   "summary": "Integrated sensing and communication (ISAC) enables simultaneous data transmission and environmental sensing by exploiting shared wireless resources, including spectrum, waveforms, and hardware. However, this integration also creates a joint attack surface, where an adversary may eavesdrop on,…",
+   "source": "arXiv cs.CR (agents)",
    "sources": [
-    "arXiv cs.CR (LLM security)"
+    "arXiv cs.CR (agents)"
    ],
-   "category": "llm_security",
-   "published": "2026-12-22T23:39:17Z",
-   "first_seen": "2026-12-24T10:34:26.825443Z",
+   "category": "ai_pentest",
+   "published": "2026-12-23T21:14:50Z",
+   "first_seen": "2026-12-25T10:43:39.061993Z",
    "importance": 27,
    "is_hot": false,
    "tags": [
     "cs.CR",
-    "cs.AI",
-    "ai agent"
+    "agentic"
    ],
-   "title_ru": "Песочница AgentBridged: изоляция нескольких агентов для безопасных рабочих процессов ИИ",
-   "summary_ru": "Контейнеризация ограничивает место выполнения ИИ-агента, но сама по себе не предотвращает неправомерное использование файлов, учетных данных или доступа к сети, законно доступных в его среде. Недавние сообщения о скоординированной деятельности ИИ-агентов с участием Hugging Face подчеркивают необходимость учета рисков…"
+   "title_ru": "Мультимодальный агентный ИИ для унифицированной идентификации атак в системах ISAC",
+   "summary_ru": "Интегрированное зондирование и связь (ISAC) обеспечивает одновременную передачу данных и зондирование окружающей среды за счет использования общих беспроводных ресурсов, включая спектр, сигналы и аппаратное обеспечение. Однако такая интеграция также создает общую поверхность атаки, где злоумышленник может перехватывать…"
+  },
+  {
+   "id": "f820af7b4d9c",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+   "source": "Microsoft Threat Intelligence",
+   "sources": [
+    "Microsoft Threat Intelligence"
+   ],
+   "category": "threat_intel",
+   "published": "2026-12-23T02:43:08Z",
+   "first_seen": "2026-12-23T10:18:46.873330Z",
+   "importance": 27,
+   "is_hot": false,
+   "tags": [
+    "CVE-2026-143945",
+    "Node.js",
+    "Remote code execution",
+    "Vulnerability",
+    "remote code execution"
+   ],
+   "title_ru": "Защита от критической уязвимости JSON.parse в Node.js",
+   "summary_ru": "Уязвимость CVE-2026-143945 позволяет неаутентифицированным злоумышленникам вызывать сбои в работе приложений Node.js и, при определенных условиях, выполнять код. Узнайте, как находить, исправлять и защищать уязвимые приложения. Публикация «Защита от критической уязвимости JSON.parse в Node.js» впервые появилась в блоге Microsoft Security Blog."
   },
   {
    "id": "0c1210ef46f2",
@@ -10293,24 +10115,87 @@
    "summary_ru": "Уровень оболочки — это канал, через который вредоносный контент попадает в агент на основе LLM. В предыдущих работах были установлены эффекты меток и памяти на A2A-конверты с несколькими агентами, но структура весов, когда инструменты MCP и память сосуществуют в одном агенте, остается неясной. Наша модель угроз предполагает, что злоумышленник…"
   },
   {
-   "id": "e0673355fb32",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security…",
+   "id": "488180969009",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal…",
    "source": "The Hacker News",
    "sources": [
     "The Hacker News"
    ],
    "category": "news",
-   "published": "2026-12-25T15:53:47Z",
-   "first_seen": "2026-12-25T18:46:59.730230Z",
+   "published": "2026-12-30T07:57:59Z",
+   "first_seen": "2026-12-30T17:05:48.116755Z",
    "importance": 26,
    "is_hot": false,
    "tags": [
-    "rce"
+    "c2"
    ],
-   "title_ru": "Adminer устраняет критическую уязвимость RCE, требующую аутентификации, но официальный образ Docker по-прежнему содержит уязвимую версию",
-   "summary_ru": "Adminer выпустил версию 6.3.4, чтобы устранить критическую уязвимость, которая позволяла посетителю без учетной записи выполнять код на веб-сервере через страницу входа. Атака осуществляется через код подключения к PostgreSQL инструмента для управления базами данных. Разработчик оценил уязвимость в 9,8 балла из 10 в бюллетене по безопасности…"
+   "title_ru": "Тысячи iPhone заражены вредоносным ПО, которое считывает адреса C2, скрытые в логотипах брендов",
+   "summary_ru": "Была замечена активная кампания с использованием украденных изображений известных логотипов для сокрытия серверов управления и контроля (C2) похитителя данных, который в конце декабря 2026 года заразил тысячи iPhone в более чем 90 странах и территориях. Похититель, получивший название P7, способен украсть…"
+  },
+  {
+   "id": "f1cac3a4ec89",
+   "title": "Signals Intelligence Forensics: Tracking All Bluetooth and BLE Devices in Your Physical Environment, Part 1",
+   "url": "https://hackers-arise.com/signals-intelligence-forensics-tracking-all-bluetooth-and-ble-devices-in-your-physical-environment-part-1/",
+   "summary": "Welcome back, my aspiring cyberwarriors! The team at Hackers-Arise has been doing forensic investigations for a number of years and in recent years, the number of attacks against Bluetooth-enabled devices has increased dramatically. This includes speakers, lights, garage door openers, and just…",
+   "source": "Hackers-Arise",
+   "sources": [
+    "Hackers-Arise"
+   ],
+   "category": "red_team_ref",
+   "published": "2026-12-28T15:10:56Z",
+   "first_seen": "2026-12-28T22:36:46.387262Z",
+   "importance": 26,
+   "is_hot": false,
+   "tags": [
+    "Digital Forensics",
+    "SDR/Signals Intelligence"
+   ],
+   "title_ru": "Радиоэлектронная разведка: отслеживание всех устройств Bluetooth и BLE в вашей физической среде, часть 1",
+   "summary_ru": "С возвращением, мои начинающие кибервоины! Команда Hackers-Arise уже много лет проводит криминалистические расследования, и в последние годы количество атак на устройства с поддержкой Bluetooth резко возросло. Речь идет о колонках, светильниках, устройствах для открывания гаражных ворот и многом другом…"
+  },
+  {
+   "id": "fdafb3598563",
+   "title": "Privacy-Preserving Edge-Cloud Agent Collaboration through Commitment-Boundary Verification",
+   "url": "https://arxiv.org/abs/2612.44822v1",
+   "summary": "Tool-augmented agents acting on private user records under complex policies face a sharp tension between cloud privacy exposure and standalone edge policy errors. Existing privacy-preserving frameworks adopt redacted cloud planning, inducing a structural deadlock. Removing sensitive entities and…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-28T13:13:29Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
+   "importance": 26,
+   "is_hot": false,
+   "tags": [
+    "cs.CR"
+   ],
+   "title_ru": "Совместная работа агентов периферийного облака с сохранением конфиденциальности посредством проверки границ обязательств",
+   "summary_ru": "Агенты с расширенными инструментами, работающие с личными записями пользователей в соответствии со сложными политиками, сталкиваются с резким противоречием между раскрытием конфиденциальности в облаке и ошибками отдельных пограничных политик. Существующие системы сохранения конфиденциальности используют отредактированное облачное планирование, что приводит к структурному тупику. Удаление конфиденциальных объектов и…"
+  },
+  {
+   "id": "1336b1fbc6ea",
+   "title": "Gibberish Detector: High-Accuracy Text Classification Model",
+   "url": "https://arxiv.org/abs/2612.44778v1",
+   "summary": "Before the generative AI era, Gibberish Detector was built to keep gibberish out of conversational chatbots. Its use has since grown far beyond anything it was built for. Meant to check what people type, this small classifier has over 12 million downloads and today judges what language models…",
+   "source": "arXiv cs.CR (agents)",
+   "sources": [
+    "arXiv cs.CR (agents)"
+   ],
+   "category": "ai_pentest",
+   "published": "2026-12-28T12:43:23Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
+   "importance": 26,
+   "is_hot": false,
+   "tags": [
+    "cs.CL",
+    "cs.CR",
+    "cs.LG"
+   ],
+   "title_ru": "Детектор тарабарщины: высокоточная модель классификации текста",
+   "summary_ru": "До эпохи генеративного искусственного интеллекта программа Gibberish Detector была создана для того, чтобы не допускать попадания тарабарщины в диалоговые чат-боты. С тех пор его использование вышло далеко за пределы того, для чего он был создан. Этот небольшой классификатор, предназначенный для проверки того, что люди печатают, скачан более 12 миллионов раз и сегодня определяет, какие языковые модели…"
   },
   {
    "id": "c56c5ab286a0",
@@ -10331,6 +10216,28 @@
    ],
    "title_ru": "PaperCut предупреждает об активной эксплуатации нескольких неустраненных уязвимостей на серверах NG/MF, подключенных к Интернету",
    "summary_ru": "Компания PaperCut предупредила, что злоумышленники активно используют множество уязвимостей нулевого дня в подключенных к Интернету экземплярах ее программного обеспечения для управления печатью NG/MF посредством, по ее словам, многоэтапных атак, генерируемых искусственным интеллектом (ИИ). Компания-разработчик программного обеспечения заявила, что получила…"
+  },
+  {
+   "id": "8456a9374c10",
+   "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+   "url": "https://arxiv.org/abs/2612.38059v1",
+   "summary": "Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its environment. Recent reporting on coordinated AI-agent activity involving Hugging Face highlights the need to consider risks…",
+   "source": "arXiv cs.CR (LLM security)",
+   "sources": [
+    "arXiv cs.CR (LLM security)"
+   ],
+   "category": "llm_security",
+   "published": "2026-12-22T23:39:17Z",
+   "first_seen": "2026-12-24T10:34:26.825443Z",
+   "importance": 26,
+   "is_hot": false,
+   "tags": [
+    "cs.CR",
+    "cs.AI",
+    "ai agent"
+   ],
+   "title_ru": "Песочница AgentBridged: изоляция нескольких агентов для безопасных рабочих процессов ИИ",
+   "summary_ru": "Контейнеризация ограничивает место выполнения ИИ-агента, но сама по себе не предотвращает неправомерное использование файлов, учетных данных или доступа к сети, законно доступных в его среде. Недавние сообщения о скоординированной деятельности ИИ-агентов с участием Hugging Face подчеркивают необходимость учета рисков…"
   },
   {
    "id": "42f7f8aebe9c",
@@ -10454,12 +10361,14 @@
    ],
    "category": "offensive_research",
    "published": "2026-11-05T14:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 26,
    "is_hot": false,
    "tags": [
     "penetration testing"
-   ]
+   ],
+   "title_ru": "Что такое агентская привязь? Как работают инструменты безопасности искусственного интеллекта",
+   "summary_ru": "Два инструмента безопасности искусственного интеллекта могут использовать одну и ту же модель и давать совершенно разные результаты. Разница заключается в подвеске. В этом посте объясняется, что такое набор агентов, как работает его цикл выполнения и почему выбор контекста, проверки и объема имеет значение для тестирования на проникновение с использованием искусственного интеллекта."
   },
   {
    "id": "12b23315ade9",
@@ -10472,12 +10381,14 @@
    ],
    "category": "offensive_research",
    "published": "2026-10-14T13:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 26,
    "is_hot": false,
    "tags": [
     "penetration testing"
-   ]
+   ],
+   "title_ru": "За закрытыми дверями: как физическое тестирование на проникновение обеспечивает конфиденциальные разговоры",
+   "summary_ru": "Закрытие двери не делает комнату безопасной. Алете Денис рассказывает, как тестирование на физическое проникновение позволяет оценить, могут ли неавторизованные люди проникнуть в чувствительные места, взаимодействовать с оборудованием или оставить что-то после себя, не заметив и не сообщив об этом."
   },
   {
    "id": "928245ecb2eb",
@@ -10540,6 +10451,26 @@
    "summary_ru": "В 2 часа ночи злоумышленник направляет ИИ на цель и позволяет кампании работать самостоятельно. Он находит открытый VPN-шлюз, пытается использовать эксплойт, но терпит неудачу, автоматически перезаписывает его и пытается снова. Двадцать минут спустя он внутри, и никто из атакующих не прикоснулся к клавиатуре. У защитников тоже есть ИИ,…"
   },
   {
+   "id": "e0673355fb32",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security…",
+   "source": "The Hacker News",
+   "sources": [
+    "The Hacker News"
+   ],
+   "category": "news",
+   "published": "2026-12-25T15:53:47Z",
+   "first_seen": "2026-12-25T18:46:59.730230Z",
+   "importance": 25,
+   "is_hot": false,
+   "tags": [
+    "rce"
+   ],
+   "title_ru": "Adminer устраняет критическую уязвимость RCE, требующую аутентификации, но официальный образ Docker по-прежнему содержит уязвимую версию",
+   "summary_ru": "Adminer выпустил версию 6.3.4, чтобы устранить критическую уязвимость, которая позволяла посетителю без учетной записи выполнять код на веб-сервере через страницу входа. Атака осуществляется через код подключения к PostgreSQL инструмента для управления базами данных. Разработчик оценил уязвимость в 9,8 балла из 10 в бюллетене по безопасности…"
+  },
+  {
    "id": "2d4290ca6379",
    "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference",
    "url": "https://arxiv.org/abs/2612.38215v1",
@@ -10582,53 +10513,6 @@
    ],
    "title_ru": "Все, что я хочу на Рождество, — это безопасный анальный вибратор с Bluetooth",
    "summary_ru": "Рождество в Pen Test Partners не обходится без проверки безопасности чего-нибудь слегка странного. Поэтому, естественно, мы снова изучаем анальные пробки с Bluetooth. Я изучал линейку устройств LoveSpouse с управлением через приложение — набор секс-игрушек, которыми можно управлять с помощью приложения LoveSpouse.…"
-  },
-  {
-   "id": "46150f97ea00",
-   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
-   "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
-   "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "sources": [
-    "Unit 42"
-   ],
-   "category": "threat_intel",
-   "published": "2026-12-21T22:15:05Z",
-   "first_seen": "2026-12-22T02:42:47.113118Z",
-   "importance": 25,
-   "is_hot": false,
-   "tags": [
-    "General",
-    "Insights",
-    "Agentic AI",
-    "Agentic Offensive Framework",
-    "LLM",
-    "llm",
-    "agentic"
-   ],
-   "title_ru": "Прерывание жизненного цикла атаки с использованием агентов: тактическая защита от агрессивных фреймворков с использованием агентов",
-   "summary_ru": "Мы рассмотрим, как злоумышленники используют AOF для повышения скорости и эффективности атак, проанализируем ключевые платформы и поделимся стратегиями защиты. Публикация «Прерывание жизненного цикла агентских атак: тактическая защита от агентских платформ для атак» впервые появилась на сайте Unit 42."
-  },
-  {
-   "id": "fb7a1aeafc60",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
-   "source": "The Hacker News",
-   "sources": [
-    "The Hacker News"
-   ],
-   "category": "news",
-   "published": "2026-12-19T06:49:06Z",
-   "first_seen": "2026-12-19T12:25:09.143033Z",
-   "importance": 25,
-   "is_hot": false,
-   "tags": [
-    "exploit",
-    "exploited"
-   ],
-   "title_ru": "Хакеры используют две уязвимости плагина Acronis Backup, угрожая серверам хостинга Linux",
-   "summary_ru": "В пятницу Агентство США по кибербезопасности и безопасности инфраструктуры (CISA) добавило в свой каталог известных эксплуатируемых уязвимостей (KEV) две уязвимости высокой степени серьезности, затрагивающие плагин Acronis Backup для cPanel и WebHost Manager (WHM). Это произошло после сообщений об активной…"
   },
   {
    "id": "abc6c2fe5d52",
@@ -11107,7 +10991,7 @@
    ],
    "category": "red_team_ref",
    "published": "2026-04-01T00:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 25,
    "is_hot": false,
    "tags": [
@@ -11129,7 +11013,7 @@
    ],
    "category": "red_team_ref",
    "published": "2026-03-17T00:00:00Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 25,
    "is_hot": false,
    "tags": [
@@ -11137,26 +11021,6 @@
     "announcements",
     "red team"
    ]
-  },
-  {
-   "id": "4370c708615b",
-   "title": "A Defensive Framework to Mitigate Agentic Attacks",
-   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-   "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next…",
-   "source": "The Hacker News",
-   "sources": [
-    "The Hacker News"
-   ],
-   "category": "news",
-   "published": "2026-12-29T12:15:11Z",
-   "first_seen": "2026-12-29T17:21:27.946902Z",
-   "importance": 24,
-   "is_hot": false,
-   "tags": [
-    "agentic"
-   ],
-   "title_ru": "Защитная система для смягчения агентских атак",
-   "summary_ru": "Для атаки вторжения больше не нужен человек. Теперь злоумышленники передают всю задачу вторжения программному обеспечению. Агентические наступательные структуры дают агентам ИИ цель и набор обычных хакерских инструментов. Агенты сканируют, пробуют, считывают результат и пробуют снова, день и ночь, а планировщик назначает каждому следующее…"
   },
   {
    "id": "e0e651f89c24",
@@ -11288,6 +11152,32 @@
    "summary_ru": "Агенты на основе больших языковых моделей (LLM) всё чаще действуют от имени пользователей с помощью внешних инструментов и сервисов, что выявляет разрыв между аутентификацией и авторизацией на уровне задач. Сегодня агент действует с использованием учетных данных на предъявителя, которые выдают себя за пользователя. Такие учетные данные не содержат ни идентификатора агента…"
   },
   {
+   "id": "46150f97ea00",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+   "source": "Unit 42",
+   "sources": [
+    "Unit 42"
+   ],
+   "category": "threat_intel",
+   "published": "2026-12-21T22:15:05Z",
+   "first_seen": "2026-12-22T02:42:47.113118Z",
+   "importance": 24,
+   "is_hot": false,
+   "tags": [
+    "General",
+    "Insights",
+    "Agentic AI",
+    "Agentic Offensive Framework",
+    "LLM",
+    "llm",
+    "agentic"
+   ],
+   "title_ru": "Прерывание жизненного цикла атаки с использованием агентов: тактическая защита от агрессивных фреймворков с использованием агентов",
+   "summary_ru": "Мы рассмотрим, как злоумышленники используют AOF для повышения скорости и эффективности атак, проанализируем ключевые платформы и поделимся стратегиями защиты. Публикация «Прерывание жизненного цикла агентских атак: тактическая защита от агентских платформ для атак» впервые появилась на сайте Unit 42."
+  },
+  {
    "id": "05536754d0ec",
    "title": "BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow",
    "url": "https://arxiv.org/abs/2612.33582v1",
@@ -11308,6 +11198,27 @@
    ],
    "title_ru": "BRACE: Синий/Красный агентный поток EDA для обеспечения конфиденциальности",
    "summary_ru": "Обычно разработчики сначала оптимизируют микросхему с точки зрения производительности, а затем добавляют функции безопасности, стараясь свести к минимуму их влияние на производительность. Мы представляем BRACE, который автоматизирует проектирование и верификацию с помощью синих агентов и интегрирует обеспечение конфиденциальности с помощью красного агента. BRACE объединяет производительность и…"
+  },
+  {
+   "id": "fb7a1aeafc60",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
+   "source": "The Hacker News",
+   "sources": [
+    "The Hacker News"
+   ],
+   "category": "news",
+   "published": "2026-12-19T06:49:06Z",
+   "first_seen": "2026-12-19T12:25:09.143033Z",
+   "importance": 24,
+   "is_hot": false,
+   "tags": [
+    "exploit",
+    "exploited"
+   ],
+   "title_ru": "Хакеры используют две уязвимости плагина Acronis Backup, угрожая серверам хостинга Linux",
+   "summary_ru": "В пятницу Агентство США по кибербезопасности и безопасности инфраструктуры (CISA) добавило в свой каталог известных эксплуатируемых уязвимостей (KEV) две уязвимости высокой степени серьезности, затрагивающие плагин Acronis Backup для cPanel и WebHost Manager (WHM). Это произошло после сообщений об активной…"
   },
   {
    "id": "aa393b27d5d8",
@@ -11358,27 +11269,6 @@
    "summary_ru": "Большие языковые модели (LLM) всё чаще используются в наступательных кибероперациях, превращаясь из офлайн-ассистентов по повышению производительности в автономных агентов. Хотя в отраслевых отчетах документируются отдельные кампании, а в академических исследованиях демонстрируются экспериментальные инструменты для проверки концепции (PoC),…"
   },
   {
-   "id": "2621a255233d",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an…",
-   "source": "The Hacker News",
-   "sources": [
-    "The Hacker News"
-   ],
-   "category": "news",
-   "published": "2026-12-18T06:00:54Z",
-   "first_seen": "2026-12-18T09:46:35.520808Z",
-   "importance": 24,
-   "is_hot": false,
-   "tags": [
-    "privilege escalation",
-    "exploit"
-   ],
-   "title_ru": "Хакеры используют еще два уязвимых места в системе резервного копирования Acronis для атак с повышением привилегий в cPanel",
-   "summary_ru": "На этой неделе компания Acronis, занимающаяся резервным копированием и защитой данных, сообщила, что злоумышленники использовали еще две уязвимости в плагине Acronis Backup для cPanel и WHM в «ограниченных, целенаправленных атаках». Обе уязвимости связаны с повышением привилегий и имеют высокий уровень серьезности. Это означает, что злоумышленник, у которого уже есть учетная запись с низкими привилегиями на…"
-  },
-  {
    "id": "91bff125653a",
    "title": "Princess Cruises phishing emails use real customer booking data",
    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -11398,72 +11288,45 @@
    ]
   },
   {
-   "id": "65e42d819ad3",
-   "title": "What is a data breach? Costs, causes and how to respond",
-   "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
-   "summary": "A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.",
-   "source": "ESET WeLiveSecurity",
+   "id": "4370c708615b",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next…",
+   "source": "The Hacker News",
    "sources": [
-    "ESET WeLiveSecurity"
+    "The Hacker News"
    ],
-   "category": "threat_intel",
-   "published": "2026-12-29T10:08:44Z",
-   "first_seen": "2026-12-30T06:43:15.605682Z",
+   "category": "news",
+   "published": "2026-12-29T12:15:11Z",
+   "first_seen": "2026-12-29T17:21:27.946902Z",
    "importance": 23,
    "is_hot": false,
    "tags": [
-    "Sidebar Position Top"
-   ]
-  },
-  {
-   "id": "d2d7e756ebeb",
-   "title": "2026 Wrapped: Unit 42 Insights Edition",
-   "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
-   "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "sources": [
-    "Unit 42"
-   ],
-   "category": "threat_intel",
-   "published": "2026-12-23T23:00:36Z",
-   "first_seen": "2026-12-24T01:32:02.748168Z",
-   "importance": 23,
-   "is_hot": false,
-   "tags": [
-    "General",
-    "Insights",
-    "AI",
-    "identity",
-    "supply chain",
-    "Unit 42 Incident Response Report"
-   ],
-   "title_ru": "2026 Завершено: Unit 42 Insights Edition",
-   "summary_ru": "Unit 42 резюмирует свои пять самых популярных блогов Insights и предлагает стратегии для групп безопасности, планирующих на 2027 год. Публикация 2026 Wrapped: Unit 42 Insights Edition впервые появилась на Unit 42."
-  },
-  {
-   "id": "c83d86940756",
-   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-   "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft…",
-   "source": "Microsoft Threat Intelligence",
-   "sources": [
-    "Microsoft Threat Intelligence"
-   ],
-   "category": "threat_intel",
-   "published": "2026-12-23T22:22:29Z",
-   "first_seen": "2026-12-24T01:32:02.748168Z",
-   "importance": 23,
-   "is_hot": false,
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "CyberStrike",
-    "DeepSeek",
-    "Frontier AI models",
     "agentic"
    ],
-   "title_ru": "За подсказками: что показывают собственные разговоры агентов-злоумышленников",
-   "summary_ru": "Атаки с использованием искусственного интеллекта становятся дешевле, но они не всегда идут по плану. Восстановленные разговоры между злоумышленниками и их ИИ-агентами показывают, что происходит за кулисами. Пост «За подсказками: что показывают разговоры агентов-злоумышленников» впервые появился на сайте Microsoft…"
+   "title_ru": "Защитная система для смягчения агентских атак",
+   "summary_ru": "Для атаки вторжения больше не нужен человек. Теперь злоумышленники передают всю задачу вторжения программному обеспечению. Агентические наступательные структуры дают агентам ИИ цель и набор обычных хакерских инструментов. Агенты сканируют, пробуют, считывают результат и пробуют снова, день и ночь, а планировщик назначает каждому следующее…"
+  },
+  {
+   "id": "2621a255233d",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an…",
+   "source": "The Hacker News",
+   "sources": [
+    "The Hacker News"
+   ],
+   "category": "news",
+   "published": "2026-12-18T06:00:54Z",
+   "first_seen": "2026-12-18T09:46:35.520808Z",
+   "importance": 23,
+   "is_hot": false,
+   "tags": [
+    "privilege escalation",
+    "exploit"
+   ],
+   "title_ru": "Хакеры используют еще два уязвимых места в системе резервного копирования Acronis для атак с повышением привилегий в cPanel",
+   "summary_ru": "На этой неделе компания Acronis, занимающаяся резервным копированием и защитой данных, сообщила, что злоумышленники использовали еще две уязвимости в плагине Acronis Backup для cPanel и WHM в «ограниченных, целенаправленных атаках». Обе уязвимости связаны с повышением привилегий и имеют высокий уровень серьезности. Это означает, что злоумышленник, у которого уже есть учетная запись с низкими привилегиями на…"
   },
   {
    "id": "7829509fb294",
@@ -11745,12 +11608,30 @@
    ],
    "category": "tools_c2",
    "published": "2026-10-03T19:08:40Z",
-   "first_seen": "2026-12-31T17:17:39.556336Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
    "importance": 23,
    "is_hot": false,
    "tags": [
     "release",
     "sliver"
+   ]
+  },
+  {
+   "id": "65e42d819ad3",
+   "title": "What is a data breach? Costs, causes and how to respond",
+   "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
+   "summary": "A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.",
+   "source": "ESET WeLiveSecurity",
+   "sources": [
+    "ESET WeLiveSecurity"
+   ],
+   "category": "threat_intel",
+   "published": "2026-12-29T10:08:44Z",
+   "first_seen": "2026-12-30T06:43:15.605682Z",
+   "importance": 22,
+   "is_hot": false,
+   "tags": [
+    "Sidebar Position Top"
    ]
   },
   {
@@ -11816,27 +11697,54 @@
    "summary_ru": "Агенты искусственного интеллекта системного уровня появятся на основных смартфонах в 2026 году. Эти агенты читают экран, проверяют уведомления, получают доступ к буферу обмена и вводят сенсорный и текстовый ввод в приложения. В отличие от автономных чат-ботов, они подключают вероятностный язык и модели языка видения непосредственно к привилегированной ОС…"
   },
   {
-   "id": "d634e4c43bbe",
-   "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2612.39801v1",
-   "summary": "LLM-based multi-agent systems (MAS) are vulnerable to attacks through inter-agent interactions. Supervised monitors trained on agents' internal activations are effective detectors, but cannot be deployed without pre-existing examples, while label-free monitors often replace the examples with…",
-   "source": "arXiv cs.CR (LLM security)",
+   "id": "d2d7e756ebeb",
+   "title": "2026 Wrapped: Unit 42 Insights Edition",
+   "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+   "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+   "source": "Unit 42",
    "sources": [
-    "arXiv cs.CR (LLM security)"
+    "Unit 42"
    ],
-   "category": "llm_security",
-   "published": "2026-12-23T19:00:04Z",
-   "first_seen": "2026-12-25T10:43:39.061993Z",
+   "category": "threat_intel",
+   "published": "2026-12-23T23:00:36Z",
+   "first_seen": "2026-12-24T01:32:02.748168Z",
    "importance": 22,
    "is_hot": false,
    "tags": [
-    "cs.MA",
-    "cs.AI",
-    "cs.CR",
-    "cs.LG"
+    "General",
+    "Insights",
+    "AI",
+    "identity",
+    "supply chain",
+    "Unit 42 Incident Response Report"
    ],
-   "title_ru": "Scout-and-Probe: онлайн-монитор без меток для многоагентных систем",
-   "summary_ru": "Многоагентные системы (MAS) на основе LLM уязвимы для атак посредством межагентного взаимодействия. Контролируемые мониторы, обученные на внутренних активациях агентов, являются эффективными детекторами, но их нельзя использовать без уже существующих примеров, в то время как мониторы без меток часто заменяют примеры…"
+   "title_ru": "2026 Завершено: Unit 42 Insights Edition",
+   "summary_ru": "Unit 42 резюмирует свои пять самых популярных блогов Insights и предлагает стратегии для групп безопасности, планирующих на 2027 год. Публикация 2026 Wrapped: Unit 42 Insights Edition впервые появилась на Unit 42."
+  },
+  {
+   "id": "c83d86940756",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft…",
+   "source": "Microsoft Threat Intelligence",
+   "sources": [
+    "Microsoft Threat Intelligence"
+   ],
+   "category": "threat_intel",
+   "published": "2026-12-23T22:22:29Z",
+   "first_seen": "2026-12-24T01:32:02.748168Z",
+   "importance": 22,
+   "is_hot": false,
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "CyberStrike",
+    "DeepSeek",
+    "Frontier AI models",
+    "agentic"
+   ],
+   "title_ru": "За подсказками: что показывают собственные разговоры агентов-злоумышленников",
+   "summary_ru": "Атаки с использованием искусственного интеллекта становятся дешевле, но они не всегда идут по плану. Восстановленные разговоры между злоумышленниками и их ИИ-агентами показывают, что происходит за кулисами. Пост «За подсказками: что показывают разговоры агентов-злоумышленников» впервые появился на сайте Microsoft…"
   },
   {
    "id": "7934f27cec2d",
@@ -11928,6 +11836,29 @@
    "tags": [
     "Sidebar Position Top"
    ]
+  },
+  {
+   "id": "d634e4c43bbe",
+   "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.39801v1",
+   "summary": "LLM-based multi-agent systems (MAS) are vulnerable to attacks through inter-agent interactions. Supervised monitors trained on agents' internal activations are effective detectors, but cannot be deployed without pre-existing examples, while label-free monitors often replace the examples with…",
+   "source": "arXiv cs.CR (LLM security)",
+   "sources": [
+    "arXiv cs.CR (LLM security)"
+   ],
+   "category": "llm_security",
+   "published": "2026-12-23T19:00:04Z",
+   "first_seen": "2026-12-25T10:43:39.061993Z",
+   "importance": 21,
+   "is_hot": false,
+   "tags": [
+    "cs.MA",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+   ],
+   "title_ru": "Scout-and-Probe: онлайн-монитор без меток для многоагентных систем",
+   "summary_ru": "Многоагентные системы (MAS) на основе LLM уязвимы для атак посредством межагентного взаимодействия. Контролируемые мониторы, обученные на внутренних активациях агентов, являются эффективными детекторами, но их нельзя использовать без уже существующих примеров, в то время как мониторы без меток часто заменяют примеры…"
   },
   {
    "id": "e28c0645ad00",
@@ -12253,6 +12184,24 @@
    "summary_ru": "★5 · Go · XZ — 基于 ARTEX 二次开发的 AI 自主攻防演练平台：多 Agent 协作渗透、边界识别、网络纵深、证据驱动、报告自动化 | Автономная платформа для пентеста с несколькими агентами, форк Autumn-27/ARTEX, созданный сообществом"
   },
   {
+   "id": "5ba4841b1365",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "source": "BleepingComputer",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "category": "news",
+   "published": "2026-12-31T20:56:54Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
+   "importance": 20,
+   "is_hot": false,
+   "tags": [
+    "Security"
+   ]
+  },
+  {
    "id": "2e9aca048868",
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -12287,6 +12236,49 @@
    "tags": [
     "Security"
    ]
+  },
+  {
+   "id": "02875657e9a8",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "source": "BleepingComputer",
+   "sources": [
+    "BleepingComputer"
+   ],
+   "category": "news",
+   "published": "2026-12-31T14:45:30Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
+   "importance": 20,
+   "is_hot": false,
+   "tags": [
+    "Security"
+   ]
+  },
+  {
+   "id": "dd24815f1931",
+   "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
+   "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
+   "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first appeared on Hackers Arise .",
+   "source": "Hackers-Arise",
+   "sources": [
+    "Hackers-Arise"
+   ],
+   "category": "red_team_ref",
+   "published": "2026-12-22T15:37:52Z",
+   "first_seen": "2026-12-31T23:41:16.304117Z",
+   "importance": 20,
+   "is_hot": false,
+   "tags": [
+    "Artificial Intelligence",
+    "AI Malware",
+    "AI Security",
+    "AI Threat Detection",
+    "artificial intelligence",
+    "Chat Template Injection",
+    "CyberSecurity",
+    "GGUF Models"
+   ]
   }
  ],
  "sources_status": [
@@ -12304,9 +12296,9 @@
    "type": "cve_nvd",
    "category": "vulnerabilities",
    "ok": true,
-   "fetched": 798,
+   "fetched": 732,
    "kept": 150,
-   "seconds": 6.9
+   "seconds": 0.7
   },
   {
    "name": "GitHub Advisories",
@@ -12360,7 +12352,7 @@
    "ok": true,
    "fetched": 50,
    "kept": 16,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "Outflank",
@@ -12368,7 +12360,7 @@
    "category": "offensive_research",
    "ok": true,
    "fetched": 10,
-   "kept": 4,
+   "kept": 3,
    "seconds": 0.3
   },
   {
@@ -12378,7 +12370,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 10,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Bishop Fox",
@@ -12415,7 +12407,7 @@
    "fetched": 5,
    "kept": 0,
    "note": "ответ есть, но всё старше max_age_days / отфильтровано",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Havoc",
@@ -12461,7 +12453,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 3,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "name": "arXiv cs.CR (LLM security)",
@@ -12470,7 +12462,7 @@
    "ok": true,
    "fetched": 40,
    "kept": 25,
-   "seconds": 0.3
+   "seconds": 0.8
   },
   {
    "name": "GitHub search (prompt injection)",
@@ -12488,7 +12480,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 4,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "name": "HackerOne Blog",
@@ -12522,7 +12514,7 @@
    "ok": true,
    "fetched": 20,
    "kept": 3,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "Hackers-Arise",
@@ -12531,7 +12523,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 10,
-   "seconds": 1.0
+   "seconds": 0.9
   },
   {
    "name": "Unit 42",
@@ -12567,7 +12559,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 21,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "The DFIR Report",
@@ -12585,7 +12577,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 3,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Securelist (Kaspersky)",
